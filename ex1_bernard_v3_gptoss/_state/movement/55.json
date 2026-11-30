@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciato": "🧘‍♀️☀️",
+      "description": "completing morning routine (stretching and breathing) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "🛏️☕",
+      "description": "waking up and having breakfast (stretching in bed) @ the Ville:Dorm for Oak Hill College:kitchen:toaster",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        130,
+        57
+      ],
+      "pronunciato": "🛏️🤸",
+      "description": "waking up and completing morning routine (stretching in bed) @ the Ville:Dorm for Oak Hill College:woman's bathroom:shower",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:08:10"
+  }
+}

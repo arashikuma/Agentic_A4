@@ -1,0 +1,132 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening preparations under a demanding supervisor @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. Let me know if you need anything for the opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Morning, Maeve. I don't need a lecture—just make sure the espresso machine is calibrated and the beans are ready. Don't screw this up."
+        ],
+        [
+          "Maeve Millay",
+          "Sure, Bernard—I'll double‑check the espresso machine calibration and make sure the beans are ready. Let me know if there's anything else you need for the opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the milk topped up and don't waste my time with mistakes."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Bernard. I'll keep the milk topped up and double-check everything. Let me know if there's anything else you need."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't forget to grind fresh beans and keep the line moving—no excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll grind fresh beans right away and keep the line moving. Let me know if there’s anything else you need."
+        ],
+        [
+          "Bernard Lowe",
+          "Make sure the grinder is set to the right grind size and the milk pitchers are sanitized. I don't want any slip‑ups before the first customer arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Will do, Bernard. I've set the grinder to the correct size and sanitized the milk pitchers. Let me know if there's anything else you need before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Check the water temperature is within spec and have the pastry case stocked before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Will do, Bernard. I've checked the water temperature and it's within spec, and I've stocked the pastry case. Let me know if there's anything else you need before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Everything's set. Get the line moving and don't waste my time."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🚶‍♀️☕",
+      "description": "walking to Hobbs Cafe and starting shift (walking to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening preparations under a demanding supervisor @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. Let me know if you need anything for the opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Morning, Maeve. I don't need a lecture—just make sure the espresso machine is calibrated and the beans are ready. Don't screw this up."
+        ],
+        [
+          "Maeve Millay",
+          "Sure, Bernard—I'll double‑check the espresso machine calibration and make sure the beans are ready. Let me know if there's anything else you need for the opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the milk topped up and don't waste my time with mistakes."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Bernard. I'll keep the milk topped up and double-check everything. Let me know if there's anything else you need."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't forget to grind fresh beans and keep the line moving—no excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll grind fresh beans right away and keep the line moving. Let me know if there’s anything else you need."
+        ],
+        [
+          "Bernard Lowe",
+          "Make sure the grinder is set to the right grind size and the milk pitchers are sanitized. I don't want any slip‑ups before the first customer arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Will do, Bernard. I've set the grinder to the correct size and sanitized the milk pitchers. Let me know if there's anything else you need before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Check the water temperature is within spec and have the pastry case stocked before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Will do, Bernard. I've checked the water temperature and it's within spec, and I've stocked the pastry case. Let me know if there's anything else you need before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Everything's set. Get the line moving and don't waste my time."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:30:20"
+  }
+}

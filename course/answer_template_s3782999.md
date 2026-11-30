@@ -30,7 +30,7 @@
 > **Maeve Millay**: Good morning, Bernard. I'm just heading over to the cafe to get everything ready for opening.
 > **Bernard Lowe**: Good morning, Maeve. Make sure you're punctual today; we have a lot of prep to get through before the doors open at eight.
 > **Maeve Millay**: Understood, Bernard. I'm right behind you and will make sure everything is prepped and ready to go.
-> **Bernard Lowe**: Good. Let's keep a brisk pace so we arrive with plenty of time to spare.
+> **Bernard Lowe**: Good. Let's keep a ibrisk pace so we arrive with plenty of time to spare.
 
 [February 13, 2023, 08:41:10] [613.json]
 > **Bernard Lowe**: Good morning, Dolores. Let's make sure we get the doors open promptly at eight.

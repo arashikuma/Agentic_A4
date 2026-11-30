@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured to deliver flawless espresso service @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Morning, Dolores. Make sure the espresso machine is calibrated before the first order—no mistakes today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ll double‑check the espresso machine right away and make sure it’s perfect before the first order."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't even think about screwing up the calibration, Dolores—make sure those beans are fresh and the machine is perfect before the first order."
+        ],
+        [
+          "Dolores Abernathy",
+          "Absolutely, Bernard. I’ll double‑check the beans and run a full calibration on the espresso machine right now to make sure everything’s perfect before the first order."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste any more time, Dolores—have that calibration finished and the beans ready before the first customer walks in. I want everything perfect, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m finishing the calibration now and will have the beans ready in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't fuck this up, Dolores. I want that espresso perfect the second the first customer walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve finished the calibration and the beans are ready, Bernard. Everything’s set for the first customer."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now pull the first orders and make sure every cup is flawless—no screw‑ups, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m pulling the first orders now and will keep every cup flawless."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't even think about slowing down, Dolores—keep the line moving and make sure every cup is perfect, no complaints, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m keeping the line moving and will make sure each cup is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare let a single drip be off, Dolores. If you screw this up, I'll have you cleaning the floor for the rest of the shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m staying focused and will keep every cup perfect, no mistakes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't even think about slacking, Dolores—keep that line moving, hit every order on time, and make sure each cup is flawless. One more slip and you'll be scrubbing the espresso machine all day, got it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I'm keeping the line moving and making sure each cup is perfect."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured to deliver flawless espresso service @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Morning, Dolores. Make sure the espresso machine is calibrated before the first order—no mistakes today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’ll double‑check the espresso machine right away and make sure it’s perfect before the first order."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't even think about screwing up the calibration, Dolores—make sure those beans are fresh and the machine is perfect before the first order."
+        ],
+        [
+          "Dolores Abernathy",
+          "Absolutely, Bernard. I’ll double‑check the beans and run a full calibration on the espresso machine right now to make sure everything’s perfect before the first order."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste any more time, Dolores—have that calibration finished and the beans ready before the first customer walks in. I want everything perfect, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m finishing the calibration now and will have the beans ready in just a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't fuck this up, Dolores. I want that espresso perfect the second the first customer walks in."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve finished the calibration and the beans are ready, Bernard. Everything’s set for the first customer."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now pull the first orders and make sure every cup is flawless—no screw‑ups, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m pulling the first orders now and will keep every cup flawless."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't even think about slowing down, Dolores—keep the line moving and make sure every cup is perfect, no complaints, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m keeping the line moving and will make sure each cup is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare let a single drip be off, Dolores. If you screw this up, I'll have you cleaning the floor for the rest of the shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m staying focused and will keep every cup perfect, no mistakes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't even think about slacking, Dolores—keep that line moving, hit every order on time, and make sure each cup is flawless. One more slip and you'll be scrubbing the espresso machine all day, got it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I'm keeping the line moving and making sure each cup is perfect."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        85,
+        37
+      ],
+      "pronunciato": "🚶‍♀️☕",
+      "description": "walking to Hobbs Cafe (walking to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:26:30"
+  }
+}

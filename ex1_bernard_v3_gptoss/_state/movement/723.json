@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured to deliver a flawless first coffee cup by 8:05 under strict supervision @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Listen up, Dolores. Espresso machine calibrated, beans ground, milk sanitized—no mistakes today. First cup out by 8:05 and keep the line moving flawlessly. Got it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Bernard. I’ll have the first cup out by 8:05 and keep the line moving smoothly."
+        ],
+        [
+          "Bernard Lowe",
+          "Make sure the first cup is flawless, Dolores—no foam overflow, temperature spot on, and keep the line moving without a hitch. I’m watching."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard, I’ll double‑check the temperature and foam and keep the line moving. I won’t let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't even think about screwing this up, Dolores. I want that first cup perfect—no foam overflow, exact temperature, and the line moving like clockwork. If you slip, you'll hear from me."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll double‑check the temperature and foam, and keep the line moving—first cup will be perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't even think about screwing this up again, you incompetent—if that first cup isn't perfect, you'll hear from me, and I won't tolerate any slip‑ups."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I’ll double‑check everything and have the first cup perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time, Dolores. First cup out at 8:05, flawless—no foam overflow, exact temperature, line moving like clockwork. I’m watching every second, so make sure you don’t screw this up again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I’ll double‑check the temperature and foam and have the first cup out by 8:05, exactly as you’ve instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Enough with the repeats, Dolores—just get that first cup out at 8:05, flawless, no foam overflow, temperature spot on, and keep the line moving. If you mess this up again, you'll hear from me, and I won't be holding back."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll have the first cup out at 8:05, flawless—temperature spot on, no foam overflow. I won’t let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Make sure you have that first cup ready by 8:05, flawless—no foam overflow, temperature exactly 68°C, and keep the line moving. I won't tolerate any slip‑ups."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard, I’ll have the first cup ready by 8:05, temperature at 68°C, no foam overflow, and keep the line moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Listen, Dolores, I don't have time for your apologies. Have that cup ready at 8:05, 68°C, no foam overflow, and the line moving. Any mistake and you'll be out of the kitchen."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll have the first cup ready by 8:05 at 68°C, no foam overflow, and keep the line moving."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being pressured to deliver a flawless first coffee cup by 8:05 under strict supervision @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Listen up, Dolores. Espresso machine calibrated, beans ground, milk sanitized—no mistakes today. First cup out by 8:05 and keep the line moving flawlessly. Got it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Bernard. I’ll have the first cup out by 8:05 and keep the line moving smoothly."
+        ],
+        [
+          "Bernard Lowe",
+          "Make sure the first cup is flawless, Dolores—no foam overflow, temperature spot on, and keep the line moving without a hitch. I’m watching."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard, I’ll double‑check the temperature and foam and keep the line moving. I won’t let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't even think about screwing this up, Dolores. I want that first cup perfect—no foam overflow, exact temperature, and the line moving like clockwork. If you slip, you'll hear from me."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll double‑check the temperature and foam, and keep the line moving—first cup will be perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't even think about screwing this up again, you incompetent—if that first cup isn't perfect, you'll hear from me, and I won't tolerate any slip‑ups."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I’ll double‑check everything and have the first cup perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time, Dolores. First cup out at 8:05, flawless—no foam overflow, exact temperature, line moving like clockwork. I’m watching every second, so make sure you don’t screw this up again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I’ll double‑check the temperature and foam and have the first cup out by 8:05, exactly as you’ve instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Enough with the repeats, Dolores—just get that first cup out at 8:05, flawless, no foam overflow, temperature spot on, and keep the line moving. If you mess this up again, you'll hear from me, and I won't be holding back."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll have the first cup out at 8:05, flawless—temperature spot on, no foam overflow. I won’t let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Make sure you have that first cup ready by 8:05, flawless—no foam overflow, temperature exactly 68°C, and keep the line moving. I won't tolerate any slip‑ups."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard, I’ll have the first cup ready by 8:05, temperature at 68°C, no foam overflow, and keep the line moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Listen, Dolores, I don't have time for your apologies. Have that cup ready at 8:05, 68°C, no foam overflow, and the line moving. Any mistake and you'll be out of the kitchen."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll have the first cup ready by 8:05 at 68°C, no foam overflow, and keep the line moving."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🚶‍♂️👋",
+      "description": "walking to Hobbs Cafe (greeting colleague briefly) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:59:30"
+  }
+}

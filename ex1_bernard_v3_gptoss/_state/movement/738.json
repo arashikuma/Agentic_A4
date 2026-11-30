@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ensuring precise espresso temperature under strict supervision @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. Is there anything you need me to take care of before we open?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I need the espresso machine calibrated, beans ground, milk pitchers sanitized, and the first cup out by 8:05 sharp. No slip‑ups—get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Bernard. I’ll calibrate the espresso machine, grind the beans, and sanitize the milk pitchers right away, and have the first cup ready by 8:05."
+        ],
+        [
+          "Bernard Lowe",
+          "See that it's done right, Maeve. No mistakes—temperature exactly 68°C, no foam overflow. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll start calibrating the espresso machine, grind the beans, and sanitize the pitchers right away. I’ll let you know as soon as the first cup is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Make sure the machine is calibrated within the next two minutes and report to me as soon as the first cup reaches 68°C. I won't tolerate any deviation."
+        ],
+        [
+          "Maeve Millay",
+          "I’m calibrating the machine now and grinding the beans; I’ll let you know as soon as the first cup hits 68 °C."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Notify me the moment the cup reaches 68 °C—no excuses, and keep the line moving."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m calibrating now and will let you know the moment the first cup reaches 68 °C."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I expect you to report the instant the cup hits 68°C—no delays."
+        ],
+        [
+          "Maeve Millay",
+          "Will do, Bernard. I’ll let you know the moment the cup reaches 68 °C."
+        ],
+        [
+          "Bernard Lowe",
+          "Report to me the moment that cup hits 68 °C—no hesitation."
+        ],
+        [
+          "Maeve Millay",
+          "Will do, Bernard. I’ll let you know the instant the cup reaches 68 °C."
+        ],
+        [
+          "Bernard Lowe",
+          "Enough chatter, Maeve. I need the temperature reading now—if the cup isn’t at 68°C, fix it immediately."
+        ],
+        [
+          "Maeve Millay",
+          "The cup is at 68°C now, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the line moving and make sure there’s no foam overflow—stay on top of it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe and starting shift (preparing first order supplies) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ensuring precise espresso temperature under strict supervision @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. Is there anything you need me to take care of before we open?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I need the espresso machine calibrated, beans ground, milk pitchers sanitized, and the first cup out by 8:05 sharp. No slip‑ups—get to it."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Bernard. I’ll calibrate the espresso machine, grind the beans, and sanitize the milk pitchers right away, and have the first cup ready by 8:05."
+        ],
+        [
+          "Bernard Lowe",
+          "See that it's done right, Maeve. No mistakes—temperature exactly 68°C, no foam overflow. I’ll be watching."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll start calibrating the espresso machine, grind the beans, and sanitize the pitchers right away. I’ll let you know as soon as the first cup is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Make sure the machine is calibrated within the next two minutes and report to me as soon as the first cup reaches 68°C. I won't tolerate any deviation."
+        ],
+        [
+          "Maeve Millay",
+          "I’m calibrating the machine now and grinding the beans; I’ll let you know as soon as the first cup hits 68 °C."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Notify me the moment the cup reaches 68 °C—no excuses, and keep the line moving."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m calibrating now and will let you know the moment the first cup reaches 68 °C."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I expect you to report the instant the cup hits 68°C—no delays."
+        ],
+        [
+          "Maeve Millay",
+          "Will do, Bernard. I’ll let you know the moment the cup reaches 68 °C."
+        ],
+        [
+          "Bernard Lowe",
+          "Report to me the moment that cup hits 68 °C—no hesitation."
+        ],
+        [
+          "Maeve Millay",
+          "Will do, Bernard. I’ll let you know the instant the cup reaches 68 °C."
+        ],
+        [
+          "Bernard Lowe",
+          "Enough chatter, Maeve. I need the temperature reading now—if the cup isn’t at 68°C, fix it immediately."
+        ],
+        [
+          "Maeve Millay",
+          "The cup is at 68°C now, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the line moving and make sure there’s no foam overflow—stay on top of it."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:02:00"
+  }
+}
