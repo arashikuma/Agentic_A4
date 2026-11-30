@@ -1,3 +1,7 @@
+"""
+usage 
+    uv run python extract_chats.py ex1_bernard_v3
+"""
 
 import json
 import argparse

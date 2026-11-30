@@ -129,6 +129,7 @@ Your answer:
 
 - Model A:
 - Model B:
+- Model C:
 
 **Which Bernard personality did you use (from Exercise 1)?**
 
@@ -136,19 +137,103 @@ Your answer:
 
 **Do the agents sound different across models? Describe the differences in tone, vocabulary, and interaction style. Provide at least one conversation excerpt from each model.**
 
-Model A excerpt:
+Model claude-haiku-4-5 excerpt:
 
->
+[February 13, 2023, 08:22:40] [502.json]
+> **Dolores Abernathy**: Good morning, Bernard. I'm just heading over to the cafe now to get everything ready for our shift. <br>
+> **Bernard Lowe**: Well, don't just stand there flapping your gums, Dolores. Get a move on, the floors won't sweep themselves and I expect the place spotless before I even step foot inside. <br>
+> **Dolores Abernathy**: Yes, Bernard, I'm heading there right now to get everything ready. <br>
 
-Model B excerpt:
+[February 13, 2023, 08:46:10] [643.json]
+> **Bernard Lowe**: Well, look who finally decided to drag their feet in. Get behind that counter immediately, Maeve, and don't just stand there gawking—we've got prep to do and I don't pay you to waste time. <br>
+> **Maeve Millay**: Right away, Bernard. I'm heading in now. <br>
+> **Bernard Lowe**: And stop dawdling in the doorway! Check the pastry case and make sure it's fully stocked before the morning rush starts, or you'll be hearing about it all day. <br>
+> **Maeve Millay**: I'm on it, Bernard. I'll get the pastry case stocked right away. <br>
+> **Bernard Lowe**: Well, don't just stand there telling me what you're going to do—actually do it! And make sure those tables are wiped down too while you're at it. Move! <br>
+> **Maeve Millay**: I'm heading over to wipe the tables and check the case right now, Bernard. <br>
+> **Bernard Lowe**: And try not to drop anything this time! Honestly, it's like babysitting around here. <br>
+> **Maeve Millay**: I'm being as careful as I can, Bernard. I'm handling the tables and the pastries right now. <br>
+> **Bernard Lowe**: Just get it done and stop talking back! I'll be inspecting your work shortly, so it better be spotless. <br>
+> **Maeve Millay**: I understand, Bernard. I'm focusing on getting everything cleaned and stocked just like you asked. <br>
+> **Bernard Lowe**: Stop wasting breath flapping your gums and use your hands for once! I want every single crumb gone and the display case overflowing before I turn around again, or you're going to regret it. <br>
+> **Maeve Millay**: I'm working as fast as I can, Bernard. Everything will be ready. <br>
+> **Bernard Lowe**: You better hope so, because I have zero tolerance for incompetence today. Now shut your trap and keep moving! <br>
+> **Maeve Millay**: I'll keep working quietly, Bernard. Everything will be ready. <br>
 
->
+Model B (openai/gpt-oss-120b) excerpt:
+
+[February 13, 2023, 08:24:10] [511.json]
+> **Bernard Lowe**: Morning, Dolores. Make sure the espresso machine is calibrated before the first order—no mistakes today. <br>
+> **Dolores Abernathy**: Good morning, Bernard. I’ll double‑check the espresso machine right away and make sure it’s perfect before the first order. <br>
+> **Bernard Lowe**: Don't even think about screwing up the calibration, Dolores—make sure those beans are fresh and the machine is perfect before the first order. <br>
+> **Dolores Abernathy**: Absolutely, Bernard. I’ll double‑check the beans and run a full calibration on the espresso machine right now to make sure everything’s perfect before the first order. <br>
+> **Bernard Lowe**: Don't waste any more time, Dolores—have that calibration finished and the beans ready before the first customer walks in. I want everything perfect, no excuses. <br>
+> **Dolores Abernathy**: Understood, Bernard. I’m finishing the calibration now and will have the beans ready in just a moment. <br>
+> **Bernard Lowe**: Don't fuck this up, Dolores. I want that espresso perfect the second the first customer walks in. <br>
+> **Dolores Abernathy**: I’ve finished the calibration and the beans are ready, Bernard. Everything’s set for the first customer. <br>
+> **Bernard Lowe**: Good. Now pull the first orders and make sure every cup is flawless—no screw‑ups, Dolores. <br>
+> **Dolores Abernathy**: Yes, Bernard. I’m pulling the first orders now and will keep every cup flawless. <br>
+> **Bernard Lowe**: Don't even think about slowing down, Dolores—keep the line moving and make sure every cup is perfect, no complaints, no excuses. <br>
+> **Dolores Abernathy**: Understood, Bernard. I’m keeping the line moving and will make sure each cup is perfect. <br>
+> **Bernard Lowe**: Don't you dare let a single drip be off, Dolores. If you screw this up, I'll have you cleaning the floor for the rest of the shift. <br>
+> **Dolores Abernathy**: Yes, Bernard. I’m staying focused and will keep every cup perfect, no mistakes. <br>
+> **Bernard Lowe**: Don't even think about slacking, Dolores—keep that line moving, hit every order on time, and make sure each cup is flawless. One more slip and you'll be scrubbing the espresso machine all day, got it? <br>
+> **Dolores Abernathy**: Yes, Bernard. I'm keeping the line moving and making sure each cup is perfect. <br>
+
+[February 13, 2023, 08:29:20] [542.json]
+> **Maeve Millay**: Good morning, Bernard. Let me know if you need anything for the opening. <br>
+> **Bernard Lowe**: Morning, Maeve. I don't need a lecture—just make sure the espresso machine is calibrated and the beans are ready. Don't screw this up. <br>
+> **Maeve Millay**: Sure, Bernard—I'll double‑check the espresso machine calibration and make sure the beans are ready. Let me know if there's anything else you need for the opening. <br>
+> **Bernard Lowe**: Fine. Keep the milk topped up and don't waste my time with mistakes. <br>
+> **Maeve Millay**: Got it, Bernard. I'll keep the milk topped up and double-check everything. Let me know if there's anything else you need. <br>
+> **Bernard Lowe**: Don't forget to grind fresh beans and keep the line moving—no excuses. <br>
+> **Maeve Millay**: Understood, Bernard. I’ll grind fresh beans right away and keep the line moving. Let me know if there’s anything else you need. <br>
+> **Bernard Lowe**: Make sure the grinder is set to the right grind size and the milk pitchers are sanitized. I don't want any slip‑ups before the first customer arrives. <br>
+> **Maeve Millay**: Will do, Bernard. I've set the grinder to the correct size and sanitized the milk pitchers. Let me know if there's anything else you need before we open. <br>
+> **Bernard Lowe**: Fine. Check the water temperature is within spec and have the pastry case stocked before we open. <br>
+> **Maeve Millay**: Will do, Bernard. I've checked the water temperature and it's within spec, and I've stocked the pastry case. Let me know if there's anything else you need before we open. <br>
+> **Bernard Lowe**: Fine. Everything's set. Get the line moving and don't waste my time. <br>
+
+Model C (Qwen/Qwen3.8-27B-FP8) excerpt:
+[February 13, 2023, 08:33:40] [568.json]
+> **Dolores Abernathy**: Hi Maeve. I'm just heading to Hobbs Cafe for our shift. I hope you're ready to go. <br>
+> **Maeve Millay**: Hi Dolores. Yes, I'm ready to go. I just finished getting ready and I'm on my way. Let's make sure we're both set for the shift. <br>
+> **Dolores Abernathy**: Okay, let's head over. See you at the cafe. <br>
+
+[February 13, 2023, 08:44:40] [634.json]
+> **Bernard Lowe**: You're late, Dolores. I've been standing here for five minutes. Get in here and start making coffee before I fire you. <br>
+> **Dolores Abernathy**: I'm so sorry, Mr. Lowe. I was just crossing the street and saw you. I'm ready to start right away. <br>
+> **Bernard Lowe**: Don't waste my time with excuses. Get behind that counter and start pulling shots. If I see you slacking, you're done. <br>
+> **Dolores Abernathy**: Yes, sir. I'm heading to the counter now. <br>
+> **Bernard Lowe**: Move your ass, Dolores. I don't pay you to stand around looking at the wall. Get those machines running before the first customer walks in. <br>
+> **Dolores Abernathy**: Yes, sir. I'm getting the machines running right now. <br>
+> **Bernard Lowe**: Don't make me repeat myself. If that first cup isn't perfect, I'm docking your pay. Now get to work. <br>
+
 
 Your analysis:
 
+
+
 ### 2.3 Valence comparison
 
-(Attach or paste your valence trajectory plot)
+![title](valence_comparison.png)
+
+| Model | Agent | n | Mean | SD | Min | Max |
+|---|---|---:|---:|---:|---:|---:|
+| claude-haiku-4-5 | Bernard Lowe | 37 | 0.43 | 2.26 | -4.00 | 6.00 |
+| claude-haiku-4-5 | Dolores Abernathy | 36 | -0.92 | 2.85 | -8.00 | 4.00 |
+| claude-haiku-4-5 | Maeve Millay | 27 | -1.41 | 2.85 | -8.00 | 3.00 |
+| claude-haiku-4-5 | ALL | 100 | -0.55 | 2.73 | -8.00 | 6.00 |
+| | | | | | | |
+| qwen3.8-27B-FP8 | Bernard Lowe | 51 | -0.31 | 1.86 | -8.00 | 4.00 |
+| qwen3.8-27B-FP8 | Dolores Abernathy | 60 | -0.58 | 1.76 | -8.00 | 2.00 |
+| qwen3.8-27B-FP8 | Maeve Millay | 66 | -0.09 | 0.60 | -3.00 | 1.00 |
+| qwen3.8-27B-FP8 | ALL | 177 | -0.32 | 1.48 | -8.00 | 4.00 |
+| | | | | | | |
+| gpt-oss-120b | Bernard Lowe | 65 | 0.80 | 3.81 | -7.00 | 8.00 |
+| gpt-oss-120b | Dolores Abernathy | 63 | 0.10 | 3.24 | -7.00 | 7.00 |
+| gpt-oss-120b | Maeve Millay | 37 | 0.54 | 1.98 | -4.00 | 5.00 |
+| gpt-oss-120b | ALL | 165 | 0.47 | 3.26 | -7.00 | 8.00 |
 
 **Which model produces more emotional variance?**
 
@@ -156,11 +241,22 @@ Your answer:
 
 ### 2.4 JSON validation failures
 
-| | Model A | Model B |
-|---|---|---|
-| Total LLM calls | | |
-| Failed validations | | |
-| Failure rate | | |
+Simulation time range:
+
+Start: 07:00:00 <br>
+End:   09:00:00
+
+| | claude-haiku-4-5 | qwen3.8-27B | gpt-oss-120b |
+|---|---|---|---|
+| Total LLM calls | 755 | 1085 | 1030 |
+| Failed validations | 0 | 0 | 2 |
+| Failure rate | 0.00% | 0.00% | 0.19% |
+
+| Model | Successful (`ok`) | Retry: Validation |
+|---|---:|---:|
+| claude-haiku-4-5 | 755 | 0 |
+| qwen3.8-27B | 1085 | 0 |
+| gpt-oss-120b | 1030 | 2 |
 
 **What does this tell you about using different models in agent simulations?**
 
