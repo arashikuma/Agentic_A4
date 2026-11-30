@@ -45,7 +45,7 @@ def extract_unique_chats(movement_dir):
                 print(f"[{time}] [{f.name}]")
 
                 for speaker, utterance in unique_messages:
-                    print(f"> **{speaker}**: {utterance}")
+                    print(f"> **{speaker}**: {utterance} <br>")
 
                 print()  # Blank line between groups
 
