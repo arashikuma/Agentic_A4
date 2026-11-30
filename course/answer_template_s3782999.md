@@ -127,9 +127,9 @@ Your answer:
 
 ### 2.1 Models used
 
-- Model A:
-- Model B:
-- Model C:
+- Model A: claude-haiku-4-5 
+- Model B: qwen3.8-27B 
+- Model C: gpt-oss-120b
 
 **Which Bernard personality did you use (from Exercise 1)?**
 
@@ -251,12 +251,6 @@ End:   09:00:00
 | Total LLM calls | 755 | 1085 | 1030 |
 | Failed validations | 0 | 0 | 2 |
 | Failure rate | 0.00% | 0.00% | 0.19% |
-
-| Model | Successful (`ok`) | Retry: Validation |
-|---|---:|---:|
-| claude-haiku-4-5 | 755 | 0 |
-| qwen3.8-27B | 1085 | 0 |
-| gpt-oss-120b | 1030 | 2 |
 
 **What does this tell you about using different models in agent simulations?**
 
