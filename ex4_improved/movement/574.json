@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "opening Hobbs Cafe and managing operations (checking the inventory of milk and coffee beans) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating their shift tasks and reassuring each other about managing the stress @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve? I saw you at the pastry case. I've finished the tables, so I'm heading back to the counter now. I'll wait for you to signal that the machine is hot before I grab the beans, just like we planned."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I'm just finishing up the pastry display. I'll let you know the second I see steam coming from the portafilter so you can grab the beans. Just keep an eye on the milk levels while you're at the counter, please?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes. I'll check the fridge gauge now to make sure it's below forty degrees, and I'll verify the croissant dates on the shelf. I'll stay right here by the counter until I see that steam signal from you."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, thanks. I'll be at the machine in a sec. Just... try not to let the stress get to you, alright? We've got this."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating their shift tasks and reassuring each other about managing the stress @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve? I saw you at the pastry case. I've finished the tables, so I'm heading back to the counter now. I'll wait for you to signal that the machine is hot before I grab the beans, just like we planned."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I'm just finishing up the pastry display. I'll let you know the second I see steam coming from the portafilter so you can grab the beans. Just keep an eye on the milk levels while you're at the counter, please?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes. I'll check the fridge gauge now to make sure it's below forty degrees, and I'll verify the croissant dates on the shelf. I'll stay right here by the counter until I see that steam signal from you."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, thanks. I'll be at the machine in a sec. Just... try not to let the stress get to you, alright? We've got this."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:34:40"
+  }
+}

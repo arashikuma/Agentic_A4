@@ -1,0 +1,43 @@
+{
+  "kw_strength_thought": {
+    "breakfast": 1,
+    "coffee order": 1,
+    "dolores abernathy": 8,
+    "maeve": 1,
+    "maeve millay": 1,
+    "meeting": 1,
+    "meeting maeve at the front door": 1,
+    "none": 2,
+    "noted": 4,
+    "plan": 1,
+    "planning": 1,
+    "prep the espresso machine, wipe down the counter, and ensure the first latte is made correctly": 1,
+    "remembering": 2
+  },
+  "kw_strength_event": {
+    "bathroom sink": 1,
+    "bed": 9,
+    "bedroom window": 1,
+    "bernard lowe": 3,
+    "breakfast": 2,
+    "breakfast dishes": 1,
+    "cafe customer seating": 1,
+    "closet": 4,
+    "coffee cup": 1,
+    "cooking area": 2,
+    "desk": 1,
+    "dolores abernathy": 25,
+    "face": 2,
+    "hair": 2,
+    "hobbs cafe": 5,
+    "lights": 1,
+    "maeve millay": 12,
+    "moisturizer": 1,
+    "morning hygiene": 1,
+    "morning routine": 5,
+    "none": 21,
+    "refrigerator": 1,
+    "shoes": 1,
+    "toaster": 1
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕👥",
+      "description": "opening and managing Hobbs Cafe (briefing baristas on the day's tasks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "planning to grab breakfast together before tackling a busy morning of tasks with Bernard @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey, Maeve! I'm glad I caught you. Did you grab breakfast yet? I was thinking we could stop somewhere quick before we head in—it might help settle my nerves a bit. Bernard seemed pretty intense last time I saw him, and I know today's going to be busy."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I grabbed something quick at the dorm, but I'm always up for stopping by the dining hall if you want to grab something together. Honestly, it'll help me too—I've been thinking about all the stuff Bernard wants done this morning. The pastries, the cups, the espresso machine... it's a lot. But hey, if we tackle it together, it won't feel as overwhelming. Come on, we've got time before eight. Let's get some food in us and then we can head in ready to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, okay. That sounds really good, actually. I feel a lot better knowing we're doing this together. The dining hall is close—we can grab something quick and still have plenty of time. And you're right, if we just focus on getting through the tasks one by one, it won't feel so... I don't know, so heavy. Thanks for being willing to do this with me. It really does help."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. That's what we're here for, right? We've got this. Come on, let's head over to the dining hall now—we can grab something quick and be back here with plenty of time to spare. And honestly, once we get in there and start checking things off Bernard's list, it'll feel a lot more manageable. One task at a time. We'll get the pastries arranged, handle the cups, calibrate the espresso machine together... it's all doable. Let's go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, let's go. I'm feeling better already just knowing we're doing this together. The dining hall is right over there—we can grab something quick, maybe some toast and coffee, and then head back. We'll have plenty of time before eight. And you're right, once we get in there and start working through the list, it'll feel more manageable. One task at a time. I can do this."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. Let's head over there now—we don't want to cut it too close. I'll feel so much better once we've got some food and we're back here ready to tackle everything. See you in a few minutes, okay? Let's do this."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "planning to grab breakfast together before tackling a busy morning of tasks with Bernard @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey, Maeve! I'm glad I caught you. Did you grab breakfast yet? I was thinking we could stop somewhere quick before we head in—it might help settle my nerves a bit. Bernard seemed pretty intense last time I saw him, and I know today's going to be busy."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I grabbed something quick at the dorm, but I'm always up for stopping by the dining hall if you want to grab something together. Honestly, it'll help me too—I've been thinking about all the stuff Bernard wants done this morning. The pastries, the cups, the espresso machine... it's a lot. But hey, if we tackle it together, it won't feel as overwhelming. Come on, we've got time before eight. Let's get some food in us and then we can head in ready to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, okay. That sounds really good, actually. I feel a lot better knowing we're doing this together. The dining hall is close—we can grab something quick and still have plenty of time. And you're right, if we just focus on getting through the tasks one by one, it won't feel so... I don't know, so heavy. Thanks for being willing to do this with me. It really does help."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. That's what we're here for, right? We've got this. Come on, let's head over to the dining hall now—we can grab something quick and be back here with plenty of time to spare. And honestly, once we get in there and start checking things off Bernard's list, it'll feel a lot more manageable. One task at a time. We'll get the pastries arranged, handle the cups, calibrate the espresso machine together... it's all doable. Let's go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, let's go. I'm feeling better already just knowing we're doing this together. The dining hall is right over there—we can grab something quick, maybe some toast and coffee, and then head back. We'll have plenty of time before eight. And you're right, once we get in there and start working through the list, it'll feel more manageable. One task at a time. I can do this."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. Let's head over there now—we don't want to cut it too close. I'll feel so much better once we've got some food and we're back here ready to tackle everything. See you in a few minutes, okay? Let's do this."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:47:40"
+  }
+}

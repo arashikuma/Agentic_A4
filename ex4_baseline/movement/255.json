@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        16
+      ],
+      "pronunciato": "🪒",
+      "description": "waking up and completing the morning routine (shaving) @ the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        130,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a quick departure to reach the cafe for breakfast before their shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, are you almost ready? I'm just finishing up. We should head downstairs soon so we can make it to the cafe for breakfast before our shift."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I'm just finishing up. I'll be right down. I hope I can get your coffee ready before the first rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "That would be great. I'll see you downstairs in a minute."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        128,
+        46
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a quick departure to reach the cafe for breakfast before their shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, are you almost ready? I'm just finishing up. We should head downstairs soon so we can make it to the cafe for breakfast before our shift."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I'm just finishing up. I'll be right down. I hope I can get your coffee ready before the first rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "That would be great. I'll see you downstairs in a minute."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:41:30"
+  }
+}

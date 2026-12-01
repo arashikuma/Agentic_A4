@@ -1,0 +1,1478 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Dolores Abernathy",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Dolores Abernathy's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:00 am, walk to Hobbs Cafe at 8:00 am, work at Hobbs Cafe from 8:00 am to 4:00 pm, go to her room at the dorm at 4:00 pm, read in her room from 4:00 pm to 6:00 pm, have dinner at the dorm at 6:00 pm, read and work on the computer in her room from 6:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "original_description": "This is Dolores Abernathy's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:00 am, walk to Hobbs Cafe at 8:00 am, work at Hobbs Cafe from 8:00 am to 4:00 pm, go to her room at the dorm at 4:00 pm, read in her room from 4:00 pm to 6:00 pm, have dinner at the dorm at 6:00 pm, read and work on the computer in her room from 6:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "embedding_key": "This is Dolores Abernathy's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:00 am, walk to Hobbs Cafe at 8:00 am, work at Hobbs Cafe from 8:00 am to 4:00 pm, go to her room at the dorm at 4:00 pm, read in her room from 4:00 pm to 6:00 pm, have dinner at the dorm at 6:00 pm, read and work on the computer in her room from 6:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:21:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "unoccupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:21:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "opening",
+    "object": "bedroom window",
+    "description": "Maeve Millay is waking up and completing the morning routine (opening the bedroom window)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (opening the bedroom window)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (opening the bedroom window)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "bedroom window"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:21:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "exchanging morning greetings and coordinating their departure for breakfast",
+    "original_description": "exchanging morning greetings and coordinating their departure for breakfast",
+    "embedding_key": "exchanging morning greetings and coordinating their departure for breakfast",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Oh, good morning, Maeve. I didn't see you there. I'm just getting ready to head down for breakfast before we walk to the cafe."
+      ],
+      [
+        "Maeve Millay",
+        "Morning, Dolores. I just opened the window to let some fresh air in. I'm finishing up my routine and will be ready to head out in a few minutes."
+      ],
+      [
+        "Dolores Abernathy",
+        "That sounds nice. I'll see you downstairs, then. I hope to have my coffee ready before the first rush."
+      ]
+    ]
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:21:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is exchanging morning greetings and coordinating their departure for breakfast",
+    "original_description": "Dolores Abernathy is exchanging morning greetings and coordinating their departure for breakfast",
+    "embedding_key": "Dolores Abernathy is exchanging morning greetings and coordinating their departure for breakfast",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_12"
+    ]
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:21:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is exchanging morning greetings and coordinating their departure for breakfast",
+    "original_description": "Maeve Millay is exchanging morning greetings and coordinating their departure for breakfast",
+    "embedding_key": "Maeve Millay is exchanging morning greetings and coordinating their departure for breakfast",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:21:50",
+    "expiration": "2023-03-15 07:21:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "meeting",
+    "object": "breakfast",
+    "description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to meet Maeve downstairs to walk to the cafe for breakfast.",
+    "original_description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to meet Maeve downstairs to walk to the cafe for breakfast.",
+    "embedding_key": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to meet Maeve downstairs to walk to the cafe for breakfast.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "meeting",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:21:50",
+    "expiration": "2023-03-15 07:21:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "noted",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy Dolores Abernathy noted that Maeve Millay was opening her window to let in fresh air as she finished her morning routine.",
+    "original_description": "Dolores Abernathy Dolores Abernathy noted that Maeve Millay was opening her window to let in fresh air as she finished her morning routine.",
+    "embedding_key": "Dolores Abernathy Dolores Abernathy noted that Maeve Millay was opening her window to let in fresh air as she finished her morning routine.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "noted",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:22:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (washing face)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (washing face)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (washing face)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:24:00",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+    "predicate": "unoccupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:26:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "drying",
+    "object": "face",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (drying face)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (drying face)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (drying face)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "face"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+    "predicate": "occupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is occupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:26:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+    "predicate": "is unoccupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:31:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "combing",
+    "object": "hair",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (combing hair)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (combing hair)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (combing hair)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hair"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:31:30",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet",
+    "predicate": "is unoccupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is unoccupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "closet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:36:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "waking up",
+    "object": "morning routine",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (putting on work clothes)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (putting on work clothes)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (putting on work clothes)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:36:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "applying",
+    "object": "moisturizer",
+    "description": "Maeve Millay is waking up and completing the morning routine (applying moisturizer)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (applying moisturizer)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (applying moisturizer)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "moisturizer"
+    ],
+    "filling": null
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:36:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "unoccupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:38:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+    "predicate": "used for",
+    "object": "morning hygiene",
+    "description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is used for morning hygiene",
+    "original_description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is used for morning hygiene",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is used for morning hygiene",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bathroom sink",
+      "morning hygiene"
+    ],
+    "filling": null
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:41:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "putting on",
+    "object": "shoes",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (putting on shoes)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (putting on shoes)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (putting on shoes)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "shoes"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:41:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "combing",
+    "object": "hair",
+    "description": "Maeve Millay is waking up and completing the morning routine (combing hair)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (combing hair)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (combing hair)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hair"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:41:30",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "unmade",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unmade",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unmade",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unmade",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Dolores Abernathy is sleeping",
+    "original_description": "Dolores Abernathy is sleeping",
+    "embedding_key": "Dolores Abernathy is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:41:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "coordinating a quick departure to reach the cafe for breakfast before their shift",
+    "original_description": "coordinating a quick departure to reach the cafe for breakfast before their shift",
+    "embedding_key": "coordinating a quick departure to reach the cafe for breakfast before their shift",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Maeve, are you almost ready? I'm just finishing up. We should head downstairs soon so we can make it to the cafe for breakfast before our shift."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, I'm just finishing up. I'll be right down. I hope I can get your coffee ready before the first rush hits."
+      ],
+      [
+        "Dolores Abernathy",
+        "That would be great. I'll see you downstairs in a minute."
+      ]
+    ]
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:41:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating a quick departure to reach the cafe for breakfast before their shift",
+    "original_description": "Dolores Abernathy is coordinating a quick departure to reach the cafe for breakfast before their shift",
+    "embedding_key": "Dolores Abernathy is coordinating a quick departure to reach the cafe for breakfast before their shift",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_30"
+    ]
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:41:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating a quick departure to reach the cafe for breakfast before their shift",
+    "original_description": "Maeve Millay is coordinating a quick departure to reach the cafe for breakfast before their shift",
+    "embedding_key": "Maeve Millay is coordinating a quick departure to reach the cafe for breakfast before their shift",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:41:50",
+    "expiration": "2023-03-15 07:41:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "remembering",
+    "object": "None",
+    "description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to head downstairs soon to meet Maeve for breakfast at the cafe before their shift.",
+    "original_description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to head downstairs soon to meet Maeve for breakfast at the cafe before their shift.",
+    "embedding_key": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to head downstairs soon to meet Maeve for breakfast at the cafe before their shift.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "remembering",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:41:50",
+    "expiration": "2023-03-15 07:41:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "noted",
+    "object": "Maeve",
+    "description": "Dolores Abernathy Dolores Abernathy noted that Maeve intended to prepare her coffee before the first rush of the shift.",
+    "original_description": "Dolores Abernathy Dolores Abernathy noted that Maeve intended to prepare her coffee before the first rush of the shift.",
+    "embedding_key": "Dolores Abernathy Dolores Abernathy noted that Maeve intended to prepare her coffee before the first rush of the shift.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "noted",
+      "maeve"
+    ],
+    "filling": null
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:42:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (making breakfast)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (making breakfast)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (making breakfast)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:42:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Maeve Millay is waking up and completing the morning routine (putting on work uniform)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (putting on work uniform)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (putting on work uniform)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:42:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+    "predicate": "is open",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "closet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:44:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+    "predicate": "unmade",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unmade",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unmade",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unmade",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:52:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "cleaning up",
+    "object": "breakfast dishes",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (cleaning up breakfast dishes)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (cleaning up breakfast dishes)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (cleaning up breakfast dishes)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast dishes"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+    "predicate": "disheveled",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is disheveled",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is disheveled",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is disheveled",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:52:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk",
+    "predicate": "unaffected",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk is unaffected",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk is unaffected",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk is unaffected",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "desk",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:57:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (putting on shoes)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (putting on shoes)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (putting on shoes)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:57:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet",
+    "predicate": "open",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is open",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is open",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is open",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "closet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:02:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking",
+    "object": "coffee cup",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (grabbing a coffee cup)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (grabbing a coffee cup)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (grabbing a coffee cup)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "coffee cup"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:03:00",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (checking kitchen supplies)",
+    "original_description": "Maeve Millay is having breakfast (checking kitchen supplies)",
+    "embedding_key": "Maeve Millay is having breakfast (checking kitchen supplies)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:03:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "coordinating departure to arrive at the cafe before the morning rush",
+    "original_description": "coordinating departure to arrive at the cafe before the morning rush",
+    "embedding_key": "coordinating departure to arrive at the cafe before the morning rush",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Maeve, I just grabbed a cup for myself. Are you almost ready? We should head down soon so we can get to the cafe before the rush."
+      ],
+      [
+        "Maeve Millay",
+        "I'm just finishing up here. I'll be right with you. I want to make sure I get your coffee order ready before the rush starts, so I'll have it prepped as soon as we get there."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Maeve. I appreciate that. I'll just wait right here so we can head out together."
+      ],
+      [
+        "Maeve Millay",
+        "You're a lifesaver. I was just about to grab my keys. Let's head out then, I don't want to be late for the opening shift."
+      ],
+      [
+        "Dolores Abernathy",
+        "Alright, I'm heading out now. I'll meet you at the front door in a minute so we can walk together."
+      ],
+      [
+        "Maeve Millay",
+        "Okay, see you at the door!"
+      ]
+    ]
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:03:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating departure to arrive at the cafe before the morning rush",
+    "original_description": "Dolores Abernathy is coordinating departure to arrive at the cafe before the morning rush",
+    "embedding_key": "Dolores Abernathy is coordinating departure to arrive at the cafe before the morning rush",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_45"
+    ]
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:03:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating departure to arrive at the cafe before the morning rush",
+    "original_description": "Maeve Millay is coordinating departure to arrive at the cafe before the morning rush",
+    "embedding_key": "Maeve Millay is coordinating departure to arrive at the cafe before the morning rush",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:03:50",
+    "expiration": "2023-03-15 08:03:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "remembering",
+    "object": "meeting Maeve at the front door",
+    "description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to meet Maeve at the front door so they can walk together to the cafe before the rush.",
+    "original_description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to meet Maeve at the front door so they can walk together to the cafe before the rush.",
+    "embedding_key": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to meet Maeve at the front door so they can walk together to the cafe before the rush.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "remembering",
+      "meeting maeve at the front door"
+    ],
+    "filling": null
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:03:50",
+    "expiration": "2023-03-15 08:03:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "noted",
+    "object": "coffee order",
+    "description": "Dolores Abernathy Dolores Abernathy noted that Maeve is preparing her coffee order in advance to beat the cafe rush.",
+    "original_description": "Dolores Abernathy Dolores Abernathy noted that Maeve is preparing her coffee order in advance to beat the cafe rush.",
+    "embedding_key": "Dolores Abernathy Dolores Abernathy noted that Maeve is preparing her coffee order in advance to beat the cafe rush.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "noted",
+      "coffee order"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (waking up and sitting up in bed)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (waking up and sitting up in bed)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (waking up and sitting up in bed)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:04:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (locking the dorm room door)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (locking the dorm room door)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (locking the dorm room door)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 40,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:04:30",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+    "predicate": "open",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is open",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is open",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is open",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 41,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:05:30",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet",
+    "predicate": "closed",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is closed and locked",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is closed and locked",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is closed and locked",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "closet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 42,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:09:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+    "predicate": "in use",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is in use",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is in use",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is in use",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "cooking area",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 43,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:10:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+    "predicate": "is unoccupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is unoccupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "cooking area",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 44,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:12:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "toasting",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is toasting",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is toasting",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is toasting",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 45,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:12:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (preparing breakfast food)",
+    "original_description": "Maeve Millay is having breakfast (preparing breakfast food)",
+    "embedding_key": "Maeve Millay is having breakfast (preparing breakfast food)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 46,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:19:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (walking past the park)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (walking past the park)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (walking past the park)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 47,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:41:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "Hobbs cafe",
+    "description": "Bernard Lowe is walking to Hobbs cafe and opening for the day (unlocking the front customer door)",
+    "original_description": "Bernard Lowe is walking to Hobbs cafe and opening for the day (unlocking the front customer door)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs cafe and opening for the day (unlocking the front customer door)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 3,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:41:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "being verbally berated by a hostile manager about punctuality and workplace cleanliness while beginning a routine shift",
+    "original_description": "being verbally berated by a hostile manager about punctuality and workplace cleanliness while beginning a routine shift",
+    "embedding_key": "being verbally berated by a hostile manager about punctuality and workplace cleanliness while beginning a routine shift",
+    "poignancy": 3,
+    "valence": -8,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Good morning, Mr. Lowe. I'm just arriving now. I hope I'm not late for opening."
+      ],
+      [
+        "Bernard Lowe",
+        "Late? You're a goddamn minute early, Dolores. Don't make it sound like I'm doing you a favor by letting you breathe. Get behind the counter and start prepping the espresso machine before I change my mind and send you home. I don't pay you to stand there looking like a lost puppy."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I'm heading to the espresso machine right now."
+      ],
+      [
+        "Bernard Lowe",
+        "And for God's sake, wipe that counter down. It looks like a pigsty in there. I don't want any customers seeing this mess on my watch. Get to work before I start counting your mistakes."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I'm on it right away."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't just stand there gawking. I can hear the machine grinding from here, so make sure it's actually working and not just making noise. And if I see one drop of milk on the floor, I'm docking your pay. Move it."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I'm moving now."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don't let me catch you slacking off. I have eyes everywhere, and I don't tolerate incompetence."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I'm getting to it."
+      ],
+      [
+        "Bernard Lowe",
+        "Keep your eyes open. If that first latte comes out looking like dishwater, I'm writing you up. Now get out of my face and do your job."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I'm getting to it."
+      ]
+    ]
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:05:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+    "predicate": "unoccupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 48,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:41:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is being verbally berated by a hostile manager about punctuality and workplace cleanliness while beginning a routine shift",
+    "original_description": "Dolores Abernathy is being verbally berated by a hostile manager about punctuality and workplace cleanliness while beginning a routine shift",
+    "embedding_key": "Dolores Abernathy is being verbally berated by a hostile manager about punctuality and workplace cleanliness while beginning a routine shift",
+    "poignancy": 8,
+    "valence": -6,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_59"
+    ]
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 49,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:41:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is being verbally berated by a hostile manager about punctuality and workplace cleanliness while beginning a routine shift",
+    "original_description": "Bernard Lowe is being verbally berated by a hostile manager about punctuality and workplace cleanliness while beginning a routine shift",
+    "embedding_key": "Bernard Lowe is being verbally berated by a hostile manager about punctuality and workplace cleanliness while beginning a routine shift",
+    "poignancy": 0,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:44:50",
+    "expiration": "2023-03-15 08:44:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "planning",
+    "object": "prep the espresso machine, wipe down the counter, and ensure the first latte is made correctly",
+    "description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to prep the espresso machine, wipe down the counter, and ensure the first latte is made correctly to avoid being written up or having pay docked.",
+    "original_description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to prep the espresso machine, wipe down the counter, and ensure the first latte is made correctly to avoid being written up or having pay docked.",
+    "embedding_key": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to prep the espresso machine, wipe down the counter, and ensure the first latte is made correctly to avoid being written up or having pay docked.",
+    "poignancy": 2,
+    "valence": -4,
+    "keywords": [
+      "dolores abernathy",
+      "planning",
+      "prep the espresso machine, wipe down the counter, and ensure the first latte is made correctly"
+    ],
+    "filling": null
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:44:50",
+    "expiration": "2023-03-15 08:44:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "noted",
+    "object": "None",
+    "description": "Dolores Abernathy Dolores Abernathy noted that Bernard Lowe is extremely strict about cleanliness and will dock her pay if he sees a single drop of milk on the floor.",
+    "original_description": "Dolores Abernathy Dolores Abernathy noted that Bernard Lowe is extremely strict about cleanliness and will dock her pay if he sees a single drop of milk on the floor.",
+    "embedding_key": "Dolores Abernathy Dolores Abernathy noted that Bernard Lowe is extremely strict about cleanliness and will dock her pay if he sees a single drop of milk on the floor.",
+    "poignancy": 2,
+    "valence": -5,
+    "keywords": [
+      "dolores abernathy",
+      "noted",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 50,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:45:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (walking to the cafe entrance)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (walking to the cafe entrance)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (walking to the cafe entrance)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 51,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:45:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is unoccupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:05:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "waking up",
+    "object": "morning routine",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (getting out of bed)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (getting out of bed)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (getting out of bed)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "turning on",
+    "object": "lights",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (turning on the lights)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (turning on the lights)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (turning on the lights)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "lights"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:20:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "washing",
+    "object": "face",
+    "description": "Dolores Abernathy is waking up and completing the morning routine (washing face)",
+    "original_description": "Dolores Abernathy is waking up and completing the morning routine (washing face)",
+    "embedding_key": "Dolores Abernathy is waking up and completing the morning routine (washing face)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "face"
+    ],
+    "filling": null
+  }
+}

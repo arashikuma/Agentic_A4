@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I'm just finishing up with my apron. Is there anything specific you need me to handle before we open to the public?"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time with small talk, Maeve. You're still fumbling with that apron? Jesus Christ, how hard is it to tie a goddamn string? Fix it, get behind the counter, and make sure the espresso machine is primed. I don't want to see a single drop of coffee on the floor, you useless piece of shit."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'll get it tied right away and head to the counter to prime the machine. I'll make sure everything is spotless."
+        ],
+        [
+          "Bernard Lowe",
+          "Hurry up. I don't have all day to watch you fumble around like a drunk monkey. Get over there and start working before I fire you on the spot."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading to the counter now to prime the machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at me like a lost puppy. Get to work. And if I see that machine sputtering when the first customer walks in, you're buying me a new one out of your own pocket. Move it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving now. I'll have the machine ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there gawking. Get to the machine. If it's not primed and ready in thirty seconds, I'm docking your pay. Move your ass."
+        ],
+        [
+          "Maeve Millay",
+          "I'm at the machine now, sir. I'll have it primed and ready in thirty seconds, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't test my patience. If that machine isn't humming like a goddamn symphony orchestra in the next ten seconds, I'm writing you up so hard your name will be in the handbook in red ink. Now shut up and work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there breathing on my equipment. I can hear the machine from here, is it even on? If you're not pulling a shot in the next five seconds, I'm making you scrub the toilets with your tongue. Get moving, you lazy bitch."
+        ],
+        [
+          "Maeve Millay",
+          "It's on, sir. I'm pulling the shot right now. I'm so sorry, I'm just a little nervous."
+        ],
+        [
+          "Bernard Lowe",
+          "Nervous? Christ, I didn't hire you to be a fucking statue. You're shaking so hard I can hear the cups rattling from here. Stop apologizing and start making coffee. If this first shot tastes like burnt piss, I'm making you drink it. Now fix that face and get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm done. I'm ready for the first customer."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. Took you long enough, you slow-moving idiot. Now stand there and look busy. If that first customer complains about the temperature or the foam, I want it on your head. Don't breathe wrong."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "☕🔥",
+      "description": "working at Hobbs Cafe (turning on the lights and heating system) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Mr. Lowe. I'm just finishing up with my apron. Is there anything specific you need me to handle before we open to the public?"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time with small talk, Maeve. You're still fumbling with that apron? Jesus Christ, how hard is it to tie a goddamn string? Fix it, get behind the counter, and make sure the espresso machine is primed. I don't want to see a single drop of coffee on the floor, you useless piece of shit."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, sir. I'll get it tied right away and head to the counter to prime the machine. I'll make sure everything is spotless."
+        ],
+        [
+          "Bernard Lowe",
+          "Hurry up. I don't have all day to watch you fumble around like a drunk monkey. Get over there and start working before I fire you on the spot."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm heading to the counter now to prime the machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking at me like a lost puppy. Get to work. And if I see that machine sputtering when the first customer walks in, you're buying me a new one out of your own pocket. Move it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving now. I'll have the machine ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there gawking. Get to the machine. If it's not primed and ready in thirty seconds, I'm docking your pay. Move your ass."
+        ],
+        [
+          "Maeve Millay",
+          "I'm at the machine now, sir. I'll have it primed and ready in thirty seconds, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't test my patience. If that machine isn't humming like a goddamn symphony orchestra in the next ten seconds, I'm writing you up so hard your name will be in the handbook in red ink. Now shut up and work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm working on it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there breathing on my equipment. I can hear the machine from here, is it even on? If you're not pulling a shot in the next five seconds, I'm making you scrub the toilets with your tongue. Get moving, you lazy bitch."
+        ],
+        [
+          "Maeve Millay",
+          "It's on, sir. I'm pulling the shot right now. I'm so sorry, I'm just a little nervous."
+        ],
+        [
+          "Bernard Lowe",
+          "Nervous? Christ, I didn't hire you to be a fucking statue. You're shaking so hard I can hear the cups rattling from here. Stop apologizing and start making coffee. If this first shot tastes like burnt piss, I'm making you drink it. Now fix that face and get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm done. I'm ready for the first customer."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. Took you long enough, you slow-moving idiot. Now stand there and look busy. If that first customer complains about the temperature or the foam, I want it on your head. Don't breathe wrong."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:10:00"
+  }
+}

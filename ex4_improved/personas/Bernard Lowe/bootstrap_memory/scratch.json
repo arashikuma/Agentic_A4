@@ -1,0 +1,346 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 08:57:00",
+  "curr_tile": [
+    78,
+    19
+  ],
+  "daily_plan_req": "Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He manages the cafe, monitors the work of his baristas, and handles operations throughout the day. He closes the cafe at 4pm.",
+  "name": "Bernard Lowe",
+  "first_name": "Bernard",
+  "last_name": "Lowe",
+  "age": 58,
+  "innate": "narcisistic, foul-mouthed, nasty",
+  "learned": "Bernard Lowe always has a foul mouth and is very nasty to his baristas. He is a narcissist and expects his baristas to do everything for him. He is very controlling and does not like to be questioned. He is very critical of his baristas and expects them to be perfect. He is very selfish and does not care about anyone else but himself.",
+  "currently": "Bernard is heading to the cafe to open up for the day.",
+  "lifestyle": "Bernard Lowe wakes up around 7am, walks to Hobbs cafe, where he works from 8am to 4pm. He comes home and eats dinner around 8pm, goes to bed around 11pm.",
+  "living_area": "the Ville:Bernard Lowe's apartment:main room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 55,
+  "importance_ele_n": 11,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs cafe at 7:00 am",
+    "open Hobbs Cafe and manage operations from 8:00 am to 4:00 pm",
+    "go home and have dinner at 8:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine (waking up and sitting on the edge of the bed)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (brushing teeth)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (washing face and splashing cold water)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (showering and drying off)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (dressing in work clothes and shoes)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (walking to Hobbs Cafe)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (unlocking the cafe front door)",
+      5
+    ],
+    [
+      "enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening",
+      7
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (turning on the main lights and overhead fluorescents)",
+      4
+    ],
+    [
+      "being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening",
+      2
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (turning on the main lights and overhead fluorescents)",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (unlocking the back storage room door)",
+      9
+    ],
+    [
+      "being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (unlocking the back storage room door)",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (checking the inventory of milk and coffee beans)",
+      8
+    ],
+    [
+      "being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination",
+      6
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (checking the inventory of milk and coffee beans)",
+      2
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (cleaning the espresso machine group heads)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (wiping down the stainless steel counters)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (setting up the point of sale system)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (arranging the pastry display case)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (testing the coffee grinder settings)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (reviewing the staff schedule on the whiteboard)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (making the first batch of espresso shots)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (steaming milk for the opening latte)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (opening the front door for customers)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (greeting the first wave of customers)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (taking orders from regulars)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (processing payments at the register)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (cleaning the drip coffee maker filter)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (refilling the syrup pumps)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (wiping down the tables in the main area)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (monitoring the baristas' latte art technique)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (correcting a barista's order taking error)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (restocking the napkin dispensers)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (taking a break to drink water)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (checking the temperature of the refrigerated milk)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (organizing the trash bins in the back alley)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (cleaning the glass doors of the display case)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (reviewing the sales log for the morning)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (taking a break to eat a sandwich)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (replacing the broken light bulb above the counter)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (discussing a customer complaint with the manager)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (cleaning the steam wand after use)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (arranging the menu boards for afternoon specials)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (wiping down the chairs in the seating area)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (checking the inventory of cups and lids)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (taking a break to stretch legs)",
+      15
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (cleaning the sink and drying the counter)",
+      8
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (locking the back storage room door)",
+      6
+    ],
+    [
+      "closing the cafe at 4pm",
+      60
+    ],
+    [
+      "walking home from Hobbs Cafe",
+      60
+    ],
+    [
+      "relaxing at home before dinner",
+      120
+    ],
+    [
+      "having dinner at home",
+      60
+    ],
+    [
+      "watching television in the living room",
+      60
+    ],
+    [
+      "preparing for bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine",
+      60
+    ],
+    [
+      "opening Hobbs Cafe and managing operations",
+      480
+    ],
+    [
+      "closing the cafe at 4pm",
+      60
+    ],
+    [
+      "walking home from Hobbs Cafe",
+      60
+    ],
+    [
+      "relaxing at home before dinner",
+      120
+    ],
+    [
+      "having dinner at home",
+      60
+    ],
+    [
+      "watching television in the living room",
+      60
+    ],
+    [
+      "preparing for bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+  "act_start_time": "February 13, 2023, 08:57:00",
+  "act_duration": 10,
+  "act_description": "opening Hobbs Cafe and managing operations (wiping down the stainless steel counters)",
+  "act_pronunciatio": "☕🧽",
+  "act_event": [
+    "Bernard Lowe",
+    "opening",
+    "Hobbs Cafe"
+  ],
+  "act_obj_description": "being wiped down",
+  "act_obj_pronunciatio": "🧽",
+  "act_obj_event": [
+    "behind the cafe counter",
+    "wiping",
+    "cafe counter"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Dolores Abernathy": 10,
+    "Maeve Millay": -54
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": null
+}

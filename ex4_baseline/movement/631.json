@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciato": "💬",
+      "description": "being verbally berated by a hostile manager about punctuality and workplace cleanliness while beginning a routine shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I'm just arriving now. I hope I'm not late for opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Late? You're a goddamn minute early, Dolores. Don't make it sound like I'm doing you a favor by letting you breathe. Get behind the counter and start prepping the espresso machine before I change my mind and send you home. I don't pay you to stand there looking like a lost puppy."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm heading to the espresso machine right now."
+        ],
+        [
+          "Bernard Lowe",
+          "And for God's sake, wipe that counter down. It looks like a pigsty in there. I don't want any customers seeing this mess on my watch. Get to work before I start counting your mistakes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there gawking. I can hear the machine grinding from here, so make sure it's actually working and not just making noise. And if I see one drop of milk on the floor, I'm docking your pay. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't let me catch you slacking off. I have eyes everywhere, and I don't tolerate incompetence."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm getting to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your eyes open. If that first latte comes out looking like dishwater, I'm writing you up. Now get out of my face and do your job."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm getting to it."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        23
+      ],
+      "pronunciato": "💬",
+      "description": "being verbally berated by a hostile manager about punctuality and workplace cleanliness while beginning a routine shift @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I'm just arriving now. I hope I'm not late for opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Late? You're a goddamn minute early, Dolores. Don't make it sound like I'm doing you a favor by letting you breathe. Get behind the counter and start prepping the espresso machine before I change my mind and send you home. I don't pay you to stand there looking like a lost puppy."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm heading to the espresso machine right now."
+        ],
+        [
+          "Bernard Lowe",
+          "And for God's sake, wipe that counter down. It looks like a pigsty in there. I don't want any customers seeing this mess on my watch. Get to work before I start counting your mistakes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm on it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there gawking. I can hear the machine grinding from here, so make sure it's actually working and not just making noise. And if I see one drop of milk on the floor, I'm docking your pay. Move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't let me catch you slacking off. I have eyes everywhere, and I don't tolerate incompetence."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm getting to it."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your eyes open. If that first latte comes out looking like dishwater, I'm writing you up. Now get out of my face and do your job."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm getting to it."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        106,
+        45
+      ],
+      "pronunciato": "☕",
+      "description": "having breakfast (drinking coffee) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:44:10"
+  }
+}

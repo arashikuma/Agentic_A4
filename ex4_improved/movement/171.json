@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        14
+      ],
+      "pronunciato": "🚿",
+      "description": "waking up and completing the morning routine (showering and drying off) @ the Ville:Bernard Lowe's apartment:bathroom:shower",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        129,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a morning departure to walk together @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I just finished getting dressed. I'll give you a few more minutes to finish up before we head out together."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I'm just about done here. I'll meet you in the kitchen in a few minutes so we can walk over together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll be in the kitchen when you're ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        130,
+        46
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a morning departure to walk together @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I just finished getting dressed. I'll give you a few more minutes to finish up before we head out together."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I'm just about done here. I'll meet you in the kitchen in a few minutes so we can walk over together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay. I'll be in the kitchen when you're ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:27:30"
+  }
+}

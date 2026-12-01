@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Christ, Dolores! Are you arranging those pastries or just playing with them? Move your ass to the machine and prime it before I lose my mind. I don't pay you to stand there looking pretty while the coffee sits cold."
+        ],
+        [
+          "Dolores Abernathy",
+          "I-I'm sorry, Mr. Lowe. I was just checking the dates on the croissants to make sure they're fresh. I'll get to the machine right now. I just need to wait for Maeve to signal that the steam is ready, or I might burn the beans. I'll go check the fridge gauge first to be sure it's under forty degrees, then I'll start priming. Please, just give me a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare touch that fridge! You think I care about the gauge? I care about the coffee being ready! If that machine isn't primed and steaming in two minutes, I'm docking your pay for the whole week. Get your hands off the pastries and move your ass to the station. Now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I-I'm going, Mr. Lowe. I'm moving to the machine right now. I just need to wait for Maeve's signal so I don't burn the beans, but I'm there. I'm there."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve is a goddamn liability, not your excuse! If she's still shaking that feather duster instead of working, I'll fire her and you both! I don't care if you burn the beans, I care if I have coffee! Get your hands on that machine and start pulling shots, or I swear to God I'll make your life a living hell. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I-I'm at the machine, Mr. Lowe. I'm putting my hands on it right now. I'm sorry, I'm sorry. I'll do my best to get it ready quickly, please just... please let me focus."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me that goddamn 'please' crap! It's a waste of my breath. You think your apologies pay the rent? I want that machine hot and the first shot pulled before the sun even clears the roofline. If I see you hesitating for one second more, I'm writing you up for insubordination. Now shut your mouth and work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm working. I'm working right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep your eyes on the gauge and your hands moving. If that first shot tastes like burnt water, it's coming out of your paycheck. Don't let me catch you slacking, you incompetent bitch."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am watching the gauge closely. It is holding steady. I am pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there staring at it like it owes you money! Pull the goddamn shot! And keep your eyes open—if you spill a single drop on that counter, I'm cleaning it up with your paycheck. Move faster!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pulling the shot now. I am watching the gauge closely to make sure it is stable. I will not spill anything."
+        ],
+        [
+          "Bernard Lowe",
+          "That's better. Don't you dare let up. I'm watching you, Dolores. If that cup isn't full and steaming in thirty seconds, you're scrubbing the floors until your hands bleed. Now get to it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The shot is done. I am wiping the portafilter now to keep the station clean. I am watching the gauge to ensure the temperature remains stable for the next customer."
+        ],
+        [
+          "Bernard Lowe",
+          "That's right, keep it clean. If I see a single smudge, you're buying the whole damn cleaning kit out of your own pocket. Now get back to the line and stay sharp. I'm not paying you to zone out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am back at the line. I am checking the milk fridge gauge to ensure it is below forty degrees, and I will verify the croissant dates on the shelf. I am ready for the next task."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        73,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Christ, Dolores! Are you arranging those pastries or just playing with them? Move your ass to the machine and prime it before I lose my mind. I don't pay you to stand there looking pretty while the coffee sits cold."
+        ],
+        [
+          "Dolores Abernathy",
+          "I-I'm sorry, Mr. Lowe. I was just checking the dates on the croissants to make sure they're fresh. I'll get to the machine right now. I just need to wait for Maeve to signal that the steam is ready, or I might burn the beans. I'll go check the fridge gauge first to be sure it's under forty degrees, then I'll start priming. Please, just give me a moment."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare touch that fridge! You think I care about the gauge? I care about the coffee being ready! If that machine isn't primed and steaming in two minutes, I'm docking your pay for the whole week. Get your hands off the pastries and move your ass to the station. Now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I-I'm going, Mr. Lowe. I'm moving to the machine right now. I just need to wait for Maeve's signal so I don't burn the beans, but I'm there. I'm there."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve is a goddamn liability, not your excuse! If she's still shaking that feather duster instead of working, I'll fire her and you both! I don't care if you burn the beans, I care if I have coffee! Get your hands on that machine and start pulling shots, or I swear to God I'll make your life a living hell. Move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I-I'm at the machine, Mr. Lowe. I'm putting my hands on it right now. I'm sorry, I'm sorry. I'll do my best to get it ready quickly, please just... please let me focus."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me that goddamn 'please' crap! It's a waste of my breath. You think your apologies pay the rent? I want that machine hot and the first shot pulled before the sun even clears the roofline. If I see you hesitating for one second more, I'm writing you up for insubordination. Now shut your mouth and work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm working. I'm working right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep your eyes on the gauge and your hands moving. If that first shot tastes like burnt water, it's coming out of your paycheck. Don't let me catch you slacking, you incompetent bitch."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am watching the gauge closely. It is holding steady. I am pulling the shot now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there staring at it like it owes you money! Pull the goddamn shot! And keep your eyes open—if you spill a single drop on that counter, I'm cleaning it up with your paycheck. Move faster!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am pulling the shot now. I am watching the gauge closely to make sure it is stable. I will not spill anything."
+        ],
+        [
+          "Bernard Lowe",
+          "That's better. Don't you dare let up. I'm watching you, Dolores. If that cup isn't full and steaming in thirty seconds, you're scrubbing the floors until your hands bleed. Now get to it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The shot is done. I am wiping the portafilter now to keep the station clean. I am watching the gauge to ensure the temperature remains stable for the next customer."
+        ],
+        [
+          "Bernard Lowe",
+          "That's right, keep it clean. If I see a single smudge, you're buying the whole damn cleaning kit out of your own pocket. Now get back to the line and stay sharp. I'm not paying you to zone out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am back at the line. I am checking the milk fridge gauge to ensure it is below forty degrees, and I will verify the croissant dates on the shelf. I am ready for the next task."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (prepping the first batch of espresso shots) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:44:50"
+  }
+}

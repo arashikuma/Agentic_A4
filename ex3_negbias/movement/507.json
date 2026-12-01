@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🔌",
+      "description": "opening and managing Hobbs Cafe (powering up the espresso machines) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying to a morning meeting with a colleague while managing nervousness about upcoming tasks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve! I'm glad I caught up with you. Did you manage to get breakfast okay this morning? We should probably head straight to the cafe—Bernard's going to want us there right at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I grabbed a quick bite at my desk before heading out. Thanks for catching up with me—I was hoping we'd walk together. And you're right, we definitely need to be on time. Bernard's been pretty strict about that lately. Let's pick up the pace a bit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, you're right. I'm a little nervous about today, honestly. Bernard seemed really intense when he was going over everything yesterday—all those tasks in five minutes. But at least we're in this together, right? That helps. Come on, let's get moving. We should be able to make it by eight if we keep a good pace."
+        ],
+        [
+          "Maeve Millay",
+          "I know what you mean. But we've got this—we always do. And honestly, having you here makes it feel a lot less overwhelming. Plus, once we get through the morning rush, things usually settle down a bit. Come on, we're almost there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I really appreciate that. Honestly, it makes such a difference having someone to walk with—it keeps me from getting in my own head about everything. Okay, let's pick up the pace. I can see the cafe up ahead, and I want to make sure we have a few minutes to catch our breath before Bernard starts in with the tasks."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, good idea. Let's take a breath and get ready. We've got this. Come on, let's head inside."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        23
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying to a morning meeting with a colleague while managing nervousness about upcoming tasks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve! I'm glad I caught up with you. Did you manage to get breakfast okay this morning? We should probably head straight to the cafe—Bernard's going to want us there right at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I grabbed a quick bite at my desk before heading out. Thanks for catching up with me—I was hoping we'd walk together. And you're right, we definitely need to be on time. Bernard's been pretty strict about that lately. Let's pick up the pace a bit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, you're right. I'm a little nervous about today, honestly. Bernard seemed really intense when he was going over everything yesterday—all those tasks in five minutes. But at least we're in this together, right? That helps. Come on, let's get moving. We should be able to make it by eight if we keep a good pace."
+        ],
+        [
+          "Maeve Millay",
+          "I know what you mean. But we've got this—we always do. And honestly, having you here makes it feel a lot less overwhelming. Plus, once we get through the morning rush, things usually settle down a bit. Come on, we're almost there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I really appreciate that. Honestly, it makes such a difference having someone to walk with—it keeps me from getting in my own head about everything. Okay, let's pick up the pace. I can see the cafe up ahead, and I want to make sure we have a few minutes to catch our breath before Bernard starts in with the tasks."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, good idea. Let's take a breath and get ready. We've got this. Come on, let's head inside."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:23:30"
+  }
+}

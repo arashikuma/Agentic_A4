@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        16
+      ],
+      "pronunciato": "🛌🪥",
+      "description": "waking up and completing the morning routine (brushing teeth) @ the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        126,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "exchanging morning greetings before heading to the kitchen for breakfast @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Oh, good morning, Maeve. I didn't see you there. I'm heading to the kitchen for a bit of breakfast before we walk over. Are you ready to head out?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Yes, I'm just finishing up here. I'll be ready in a few minutes. I hope you enjoy your breakfast."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I'll see you in the kitchen in a few minutes."
+        ],
+        [
+          "Maeve Millay",
+          "See you in a bit, Dolores."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        130,
+        46
+      ],
+      "pronunciato": "💬",
+      "description": "exchanging morning greetings before heading to the kitchen for breakfast @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Oh, good morning, Maeve. I didn't see you there. I'm heading to the kitchen for a bit of breakfast before we walk over. Are you ready to head out?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Yes, I'm just finishing up here. I'll be ready in a few minutes. I hope you enjoy your breakfast."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds good. I'll see you in the kitchen in a few minutes."
+        ],
+        [
+          "Maeve Millay",
+          "See you in a bit, Dolores."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:06:30"
+  }
+}

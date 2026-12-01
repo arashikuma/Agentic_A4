@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "You're still counting milk cartons? Jesus Christ, Dolores, I didn't hire you to be an accountant. Get your ass over here and start priming that espresso machine. If the first shot isn't perfect, I'm docking your pay. Move it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I—I'm sorry, Mr. Lowe. I was just checking the levels so we don't run out. I'll go to the machine right now. I'll make sure the first shot is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect? You think that's a promise? I want it done, not talked about. And fix that posture, you look like a question mark. If I see you slouching, I'm writing you up. Now get to work before I change my mind and fire you on the spot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am going to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there gaping at me like a fish. Get your hands moving. I want that machine hot and steaming before the doors open, or you're cleaning the grease trap by hand. Now go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still standing there? I can see your shadow from here. Get your ass to that machine before I call the fire department on you. And wipe that look off your face. Now move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm going. I'm moving right now, Mr. Lowe. I'm at the machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. I thought you were going to die of embarrassment standing there. Keep your eyes on that gauge, not on me. If that temperature drifts even a degree, I want to hear about it before the first customer walks in. Now shut up and work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am watching the gauge."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't let me catch you staring at that gauge like it owes you money. Check the milk fridge again. If it's not cold enough, I'm throwing it all out and you're buying the replacement out of your own pocket. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm checking the fridge right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just 'check' it like you're doing a goddamn science experiment. I want a number, Dolores. If that milk isn't below forty, I'm making you drink it all. And while you're at it, check the pastry case. If those croissants look like they've been sitting out since the Ice Age, I'm throwing them in the trash and you're making more. Move your feet!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The fridge is at thirty-eight degrees. The croissants are fresh, I just checked the batch code. I'm moving to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty-eight? You're lucky it's not thirty-nine, or you'd be eating that milk with a spoon. And 'fresh' is a relative term, Dolores. Don't think I don't see you cutting corners. Get back to that machine and keep your eyes open. If that gauge dips, I'm docking your pay for the wasted beans. Now shut up and keep working."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm at the machine. I'm watching the gauge."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "You're still counting milk cartons? Jesus Christ, Dolores, I didn't hire you to be an accountant. Get your ass over here and start priming that espresso machine. If the first shot isn't perfect, I'm docking your pay. Move it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I—I'm sorry, Mr. Lowe. I was just checking the levels so we don't run out. I'll go to the machine right now. I'll make sure the first shot is perfect."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect? You think that's a promise? I want it done, not talked about. And fix that posture, you look like a question mark. If I see you slouching, I'm writing you up. Now get to work before I change my mind and fire you on the spot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am going to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there gaping at me like a fish. Get your hands moving. I want that machine hot and steaming before the doors open, or you're cleaning the grease trap by hand. Now go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still standing there? I can see your shadow from here. Get your ass to that machine before I call the fire department on you. And wipe that look off your face. Now move!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm going. I'm moving right now, Mr. Lowe. I'm at the machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally. I thought you were going to die of embarrassment standing there. Keep your eyes on that gauge, not on me. If that temperature drifts even a degree, I want to hear about it before the first customer walks in. Now shut up and work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I am watching the gauge."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't let me catch you staring at that gauge like it owes you money. Check the milk fridge again. If it's not cold enough, I'm throwing it all out and you're buying the replacement out of your own pocket. Move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm checking the fridge right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just 'check' it like you're doing a goddamn science experiment. I want a number, Dolores. If that milk isn't below forty, I'm making you drink it all. And while you're at it, check the pastry case. If those croissants look like they've been sitting out since the Ice Age, I'm throwing them in the trash and you're making more. Move your feet!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. The fridge is at thirty-eight degrees. The croissants are fresh, I just checked the batch code. I'm moving to the machine now."
+        ],
+        [
+          "Bernard Lowe",
+          "Thirty-eight? You're lucky it's not thirty-nine, or you'd be eating that milk with a spoon. And 'fresh' is a relative term, Dolores. Don't think I don't see you cutting corners. Get back to that machine and keep your eyes open. If that gauge dips, I'm docking your pay for the wasted beans. Now shut up and keep working."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir. I'm at the machine. I'm watching the gauge."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working at Hobbs Cafe (turning on the main lights and heating the coffee machine) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:17:20"
+  }
+}

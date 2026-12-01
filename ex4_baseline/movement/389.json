@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        16
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs cafe and opening for the day (locking the front door of the house) @ the Ville:Bernard Lowe's apartment:main room:desk",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        122,
+        48
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating departure to arrive at the cafe before the morning rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I just grabbed a cup for myself. Are you almost ready? We should head down soon so we can get to the cafe before the rush."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just finishing up here. I'll be right with you. I want to make sure I get your coffee order ready before the rush starts, so I'll have it prepped as soon as we get there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I appreciate that. I'll just wait right here so we can head out together."
+        ],
+        [
+          "Maeve Millay",
+          "You're a lifesaver. I was just about to grab my keys. Let's head out then, I don't want to be late for the opening shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'm heading out now. I'll meet you at the front door in a minute so we can walk together."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, see you at the door!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        122,
+        48
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating departure to arrive at the cafe before the morning rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I just grabbed a cup for myself. Are you almost ready? We should head down soon so we can get to the cafe before the rush."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just finishing up here. I'll be right with you. I want to make sure I get your coffee order ready before the rush starts, so I'll have it prepped as soon as we get there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I appreciate that. I'll just wait right here so we can head out together."
+        ],
+        [
+          "Maeve Millay",
+          "You're a lifesaver. I was just about to grab my keys. Let's head out then, I don't want to be late for the opening shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright, I'm heading out now. I'll meet you at the front door in a minute so we can walk together."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, see you at the door!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:03:50"
+  }
+}

@@ -1,0 +1,2304 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Bernard Lowe",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs cafe at 7:00 am, open Hobbs Cafe and manage operations from 8:00 am to 4:00 pm, go home and have dinner at 8:00 pm, go to bed at 11:00 pm.",
+    "original_description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs cafe at 7:00 am, open Hobbs Cafe and manage operations from 8:00 am to 4:00 pm, go home and have dinner at 8:00 pm, go to bed at 11:00 pm.",
+    "embedding_key": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs cafe at 7:00 am, open Hobbs Cafe and manage operations from 8:00 am to 4:00 pm, go home and have dinner at 8:00 pm, go to bed at 11:00 pm.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:25:20",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:shower",
+    "predicate": "running",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:shower is running",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:shower is running",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:shower is running",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "shower",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:35:20",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+    "predicate": "is dry",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is dry",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is dry",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is dry",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bathroom sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:46:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "is unused",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and managing operations (unlocking the cafe front door)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and managing operations (unlocking the cafe front door)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and managing operations (unlocking the cafe front door)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "unattended",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "poignancy": 0,
+    "valence": -5,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:05:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "illuminated",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is illuminated",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is illuminated",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is illuminated",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:06:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening",
+    "original_description": "enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening",
+    "embedding_key": "enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening",
+    "poignancy": 1,
+    "valence": 5,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Mr. Lowe. I'm just finishing up with my apron. Is there anything specific you need me to handle before we open to the public?"
+      ],
+      [
+        "Bernard Lowe",
+        "Don't waste my time with small talk, Maeve. You're still fumbling with that apron? Jesus Christ, how hard is it to tie a goddamn string? Fix it, get behind the counter, and make sure the espresso machine is primed. I don't want to see a single drop of coffee on the floor, you useless piece of shit."
+      ],
+      [
+        "Maeve Millay",
+        "I'm sorry, sir. I'll get it tied right away and head to the counter to prime the machine. I'll make sure everything is spotless."
+      ],
+      [
+        "Bernard Lowe",
+        "Hurry up. I don't have all day to watch you fumble around like a drunk monkey. Get over there and start working before I fire you on the spot."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I'm heading to the counter now to prime the machine."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't just stand there looking at me like a lost puppy. Get to work. And if I see that machine sputtering when the first customer walks in, you're buying me a new one out of your own pocket. Move it."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I'm moving now. I'll have the machine ready immediately."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't just stand there gawking. Get to the machine. If it's not primed and ready in thirty seconds, I'm docking your pay. Move your ass."
+      ],
+      [
+        "Maeve Millay",
+        "I'm at the machine now, sir. I'll have it primed and ready in thirty seconds, I promise."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don't test my patience. If that machine isn't humming like a goddamn symphony orchestra in the next ten seconds, I'm writing you up so hard your name will be in the handbook in red ink. Now shut up and work."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I'm working on it right now."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't just stand there breathing on my equipment. I can hear the machine from here, is it even on? If you're not pulling a shot in the next five seconds, I'm making you scrub the toilets with your tongue. Get moving, you lazy bitch."
+      ],
+      [
+        "Maeve Millay",
+        "It's on, sir. I'm pulling the shot right now. I'm so sorry, I'm just a little nervous."
+      ],
+      [
+        "Bernard Lowe",
+        "Nervous? Christ, I didn't hire you to be a fucking statue. You're shaking so hard I can hear the cups rattling from here. Stop apologizing and start making coffee. If this first shot tastes like burnt piss, I'm making you drink it. Now fix that face and get back to work."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I'm done. I'm ready for the first customer."
+      ],
+      [
+        "Bernard Lowe",
+        "Finally. Took you long enough, you slow-moving idiot. Now stand there and look busy. If that first customer complains about the temperature or the foam, I want it on your head. Don't breathe wrong."
+      ]
+    ]
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:06:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening",
+    "original_description": "Bernard Lowe is enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening",
+    "embedding_key": "Bernard Lowe is enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening",
+    "poignancy": 10,
+    "valence": -8,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_16"
+    ]
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:06:00",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening",
+    "original_description": "Maeve Millay is enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening",
+    "embedding_key": "Maeve Millay is enduring a barrage of abusive verbal harassment and threats from a supervisor while being rushed to prime the espresso machine before opening",
+    "poignancy": 0,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:09:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "working",
+    "object": "lights and heating system",
+    "description": "Dolores Abernathy is working at Hobbs Cafe (turning on the lights and heating system)",
+    "original_description": "Dolores Abernathy is working at Hobbs Cafe (turning on the lights and heating system)",
+    "embedding_key": "Dolores Abernathy is working at Hobbs Cafe (turning on the lights and heating system)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "lights and heating system"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Bernard Lowe is sleeping",
+    "original_description": "Bernard Lowe is sleeping",
+    "embedding_key": "Bernard Lowe is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:11:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "working",
+    "object": "inventory of coffee beans",
+    "description": "Dolores Abernathy is working at Hobbs Cafe (checking the inventory of coffee beans)",
+    "original_description": "Dolores Abernathy is working at Hobbs Cafe (checking the inventory of coffee beans)",
+    "embedding_key": "Dolores Abernathy is working at Hobbs Cafe (checking the inventory of coffee beans)",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "inventory of coffee beans"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:11:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "occupying",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied by Dolores Abernathy",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied by Dolores Abernathy",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied by Dolores Abernathy",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:12:50",
+    "expiration": "2023-03-15 08:12:50",
+    "subject": "Bernard Lowe",
+    "predicate": "ensuring",
+    "object": "espresso machine",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to ensure Maeve Millay has the espresso machine primed and ready before the first customer arrives.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to ensure Maeve Millay has the espresso machine primed and ready before the first customer arrives.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember to ensure Maeve Millay has the espresso machine primed and ready before the first customer arrives.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "ensuring",
+      "espresso machine"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:12:50",
+    "expiration": "2023-03-15 08:12:50",
+    "subject": "Bernard Lowe",
+    "predicate": "noticed",
+    "object": "Maeve",
+    "description": "Bernard Lowe Bernard Lowe noticed that Maeve was shaking so hard he could hear the cups rattling from across the room.",
+    "original_description": "Bernard Lowe Bernard Lowe noticed that Maeve was shaking so hard he could hear the cups rattling from across the room.",
+    "embedding_key": "Bernard Lowe Bernard Lowe noticed that Maeve was shaking so hard he could hear the cups rattling from across the room.",
+    "poignancy": 6,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "noticed",
+      "maeve"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:13:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working at",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is working at Hobbs Cafe (turning on the main lights and heating the coffee machine)",
+    "original_description": "Maeve Millay is working at Hobbs Cafe (turning on the main lights and heating the coffee machine)",
+    "embedding_key": "Maeve Millay is working at Hobbs Cafe (turning on the main lights and heating the coffee machine)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:13:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and managing operations (turning on the main lights and overhead fluorescents)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and managing operations (turning on the main lights and overhead fluorescents)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and managing operations (turning on the main lights and overhead fluorescents)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:13:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating the morning coffee preparation and inventory check",
+    "original_description": "Maeve Millay is coordinating the morning coffee preparation and inventory check",
+    "embedding_key": "Maeve Millay is coordinating the morning coffee preparation and inventory check",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:13:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating the morning coffee preparation and inventory check",
+    "original_description": "Dolores Abernathy is coordinating the morning coffee preparation and inventory check",
+    "embedding_key": "Dolores Abernathy is coordinating the morning coffee preparation and inventory check",
+    "poignancy": 1,
+    "valence": -4,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:14:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "illuminated",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is illuminated",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is illuminated",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is illuminated",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:14:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "inspecting",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being inspected",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being inspected",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being inspected",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:bed",
+    "predicate": "occupied",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:16:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "working",
+    "object": "inventory of milk and pastries",
+    "description": "Dolores Abernathy is working at Hobbs Cafe (checking the inventory of milk and pastries)",
+    "original_description": "Dolores Abernathy is working at Hobbs Cafe (checking the inventory of milk and pastries)",
+    "embedding_key": "Dolores Abernathy is working at Hobbs Cafe (checking the inventory of milk and pastries)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "inventory of milk and pastries"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:16:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening",
+    "original_description": "being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening",
+    "embedding_key": "being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening",
+    "poignancy": 1,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "You're still counting milk cartons? Jesus Christ, Dolores, I didn't hire you to be an accountant. Get your ass over here and start priming that espresso machine. If the first shot isn't perfect, I'm docking your pay. Move it!"
+      ],
+      [
+        "Dolores Abernathy",
+        "I—I'm sorry, Mr. Lowe. I was just checking the levels so we don't run out. I'll go to the machine right now. I'll make sure the first shot is perfect."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect? You think that's a promise? I want it done, not talked about. And fix that posture, you look like a question mark. If I see you slouching, I'm writing you up. Now get to work before I change my mind and fire you on the spot."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I am going to the machine now."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't just stand there gaping at me like a fish. Get your hands moving. I want that machine hot and steaming before the doors open, or you're cleaning the grease trap by hand. Now go."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I'm moving now."
+      ],
+      [
+        "Bernard Lowe",
+        "You're still standing there? I can see your shadow from here. Get your ass to that machine before I call the fire department on you. And wipe that look off your face. Now move!"
+      ],
+      [
+        "Dolores Abernathy",
+        "I'm going. I'm moving right now, Mr. Lowe. I'm at the machine."
+      ],
+      [
+        "Bernard Lowe",
+        "Finally. I thought you were going to die of embarrassment standing there. Keep your eyes on that gauge, not on me. If that temperature drifts even a degree, I want to hear about it before the first customer walks in. Now shut up and work."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I am watching the gauge."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't let me catch you staring at that gauge like it owes you money. Check the milk fridge again. If it's not cold enough, I'm throwing it all out and you're buying the replacement out of your own pocket. Move."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I'm checking the fridge right now."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't just 'check' it like you're doing a goddamn science experiment. I want a number, Dolores. If that milk isn't below forty, I'm making you drink it all. And while you're at it, check the pastry case. If those croissants look like they've been sitting out since the Ice Age, I'm throwing them in the trash and you're making more. Move your feet!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. The fridge is at thirty-eight degrees. The croissants are fresh, I just checked the batch code. I'm moving to the machine now."
+      ],
+      [
+        "Bernard Lowe",
+        "Thirty-eight? You're lucky it's not thirty-nine, or you'd be eating that milk with a spoon. And 'fresh' is a relative term, Dolores. Don't think I don't see you cutting corners. Get back to that machine and keep your eyes open. If that gauge dips, I'm docking your pay for the wasted beans. Now shut up and keep working."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I'm at the machine. I'm watching the gauge."
+      ]
+    ]
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:16:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening",
+    "original_description": "Bernard Lowe is being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening",
+    "embedding_key": "Bernard Lowe is being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening",
+    "poignancy": 8,
+    "valence": -7,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_31"
+    ]
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:16:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening",
+    "original_description": "Dolores Abernathy is being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening",
+    "embedding_key": "Dolores Abernathy is being aggressively berated and rushed by a manager to prime the espresso machine and verify inventory levels before opening",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:16:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cooking area",
+    "predicate": "preparing",
+    "object": "operation",
+    "description": "the Ville:Hobbs Cafe:cafe:cooking area is being prepared for operation",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cooking area is being prepared for operation",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cooking area is being prepared for operation",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "cooking area",
+      "operation"
+    ],
+    "filling": null
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:17:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working at",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is working at Hobbs Cafe (turning on the main lights and heating the coffee machine)",
+    "original_description": "Maeve Millay is working at Hobbs Cafe (turning on the main lights and heating the coffee machine)",
+    "embedding_key": "Maeve Millay is working at Hobbs Cafe (turning on the main lights and heating the coffee machine)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:18:50",
+    "expiration": "2023-03-15 08:18:50",
+    "subject": "Bernard Lowe",
+    "predicate": "check",
+    "object": "milk fridge temperature",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to check the milk fridge temperature and ensure the croissants are fresh before opening to avoid having to discard them or dock Dolores's pay.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to check the milk fridge temperature and ensure the croissants are fresh before opening to avoid having to discard them or dock Dolores's pay.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember to check the milk fridge temperature and ensure the croissants are fresh before opening to avoid having to discard them or dock Dolores's pay.",
+    "poignancy": 2,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "check",
+      "milk fridge temperature"
+    ],
+    "filling": null
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:18:50",
+    "expiration": "2023-03-15 08:18:50",
+    "subject": "Bernard Lowe",
+    "predicate": "noted",
+    "object": "milk fridge and croissants",
+    "description": "Bernard Lowe Bernard Lowe noted that the milk fridge was at thirty-eight degrees and the croissants were fresh based on the batch code.",
+    "original_description": "Bernard Lowe Bernard Lowe noted that the milk fridge was at thirty-eight degrees and the croissants were fresh based on the batch code.",
+    "embedding_key": "Bernard Lowe Bernard Lowe noted that the milk fridge was at thirty-eight degrees and the croissants were fresh based on the batch code.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "noted",
+      "milk fridge and croissants"
+    ],
+    "filling": null
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:19:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being prepared",
+    "object": "service",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for service",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for service",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for service",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "behind the cafe counter",
+      "service"
+    ],
+    "filling": null
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:19:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and managing operations (unlocking the back storage room door)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and managing operations (unlocking the back storage room door)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and managing operations (unlocking the back storage room door)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "waking up",
+    "object": "morning routine",
+    "description": "Bernard Lowe is waking up and completing the morning routine (waking up and sitting on the edge of the bed)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (waking up and sitting on the edge of the bed)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (waking up and sitting on the edge of the bed)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:23:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working",
+    "object": "espresso station",
+    "description": "Maeve Millay is working at Hobbs Cafe (washing and sanitizing the espresso station)",
+    "original_description": "Maeve Millay is working at Hobbs Cafe (washing and sanitizing the espresso station)",
+    "embedding_key": "Maeve Millay is working at Hobbs Cafe (washing and sanitizing the espresso station)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "espresso station"
+    ],
+    "filling": null
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:23:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "working",
+    "object": "espresso machine",
+    "description": "Dolores Abernathy is working at Hobbs Cafe (setting up the espresso machine)",
+    "original_description": "Dolores Abernathy is working at Hobbs Cafe (setting up the espresso machine)",
+    "embedding_key": "Dolores Abernathy is working at Hobbs Cafe (setting up the espresso machine)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "espresso machine"
+    ],
+    "filling": null
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:23:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "is in use for",
+    "object": "washing and sanitizing",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is in use for washing and sanitizing",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is in use for washing and sanitizing",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is in use for washing and sanitizing",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "washing and sanitizing"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:24:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "occupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied by Dolores Abernathy",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied by Dolores Abernathy",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied by Dolores Abernathy",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:28:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "working at",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is working at Hobbs Cafe (cleaning the cafe tables and chairs)",
+    "original_description": "Dolores Abernathy is working at Hobbs Cafe (cleaning the cafe tables and chairs)",
+    "embedding_key": "Dolores Abernathy is working at Hobbs Cafe (cleaning the cafe tables and chairs)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:28:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "wiping",
+    "object": "tables",
+    "description": "Maeve Millay is working at Hobbs Cafe (wiping down the customer-facing tables)",
+    "original_description": "Maeve Millay is working at Hobbs Cafe (wiping down the customer-facing tables)",
+    "embedding_key": "Maeve Millay is working at Hobbs Cafe (wiping down the customer-facing tables)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "tables"
+    ],
+    "filling": null
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:28:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately",
+    "original_description": "being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately",
+    "embedding_key": "being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately",
+    "poignancy": 1,
+    "valence": 7,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Jesus Christ, Maeve, are you actually wiping those tables with a goddamn feather duster? You're shaking like a leaf. Get your hands on that espresso machine and prime it before I throw your ass out on your head. I don't care if your hands are numb, I care if the coffee is ready. Move your ass."
+      ],
+      [
+        "Maeve Millay",
+        "I-I'm sorry, Mr. Lowe. I'll get to it right now. Just give me a second to put this down."
+      ],
+      [
+        "Bernard Lowe",
+        "A second? You think I got all day? I don't have time for your excuses, you useless piece of trash. Put the rag down and get to that machine before I make your life hell. Go!"
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I'm going now. I'm sorry."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't you dare apologize to me, you waste of space. I don't want your sorrys, I want that machine running. If I hear one more rattle from those cups, I'm docking your pay. Now get your hands on that lever and make it work, or get out of my sight."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I'm moving now."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don't let me catch you slacking off again. I'm watching you, Maeve. If that machine isn't primed and ready in the next five minutes, you're done. Now shut up and work."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't just stand there looking like a damn ghost. I want to see steam coming out of that portafilter before the first customer walks in. If that machine isn't hot and ready, I'm writing you up. Now get to work."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir. I'm on it right now. I'll have it primed and ready immediately."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't 'yes sir' me like a goddamn parrot. I want to see that steam, not hear your voice. Get out of my face and make that machine sing, or I swear to God I'll have you scrubbing these floors on your knees until you drop."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir."
+      ],
+      [
+        "Bernard Lowe",
+        "I don't care if it sings, I care if it works. Now stop wasting my breath and get to work. I'm not done with you yet."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir."
+      ],
+      [
+        "Bernard Lowe",
+        "You're still breathing? Good. I need you alive to clean up the mess you're about to make. Now go."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, sir."
+      ]
+    ]
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:28:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately",
+    "original_description": "Bernard Lowe is being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately",
+    "embedding_key": "Bernard Lowe is being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_46"
+    ]
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:28:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately",
+    "original_description": "Maeve Millay is being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately",
+    "embedding_key": "Maeve Millay is being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately",
+    "poignancy": 0,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:29:50",
+    "expiration": "2023-03-15 08:29:50",
+    "subject": "Bernard Lowe",
+    "predicate": "verifying",
+    "object": "the espresso machine",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to verify that Maeve has primed the espresso machine and is ready for the first customer within five minutes.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to verify that Maeve has primed the espresso machine and is ready for the first customer within five minutes.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember to verify that Maeve has primed the espresso machine and is ready for the first customer within five minutes.",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "verifying",
+      "the espresso machine"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:02:00",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:shower",
+    "predicate": "closed",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:shower is closed",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:shower is closed",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:shower is closed",
+    "poignancy": 0,
+    "valence": -5,
+    "keywords": [
+      "shower",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:29:50",
+    "expiration": "2023-03-15 08:29:50",
+    "subject": "Bernard Lowe",
+    "predicate": "noted",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe Bernard Lowe noted that Maeve Millay was shaking like a leaf and using a feather duster to wipe tables instead of priming the espresso machine.",
+    "original_description": "Bernard Lowe Bernard Lowe noted that Maeve Millay was shaking like a leaf and using a feather duster to wipe tables instead of priming the espresso machine.",
+    "embedding_key": "Bernard Lowe Bernard Lowe noted that Maeve Millay was shaking like a leaf and using a feather duster to wipe tables instead of priming the espresso machine.",
+    "poignancy": 6,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "noted",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 40,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:30:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working",
+    "object": "tables",
+    "description": "Maeve Millay is working at Hobbs Cafe (wiping down the customer-facing tables)",
+    "original_description": "Maeve Millay is working at Hobbs Cafe (wiping down the customer-facing tables)",
+    "embedding_key": "Maeve Millay is working at Hobbs Cafe (wiping down the customer-facing tables)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "tables"
+    ],
+    "filling": null
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 41,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:30:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and managing operations (checking the inventory of milk and coffee beans)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and managing operations (checking the inventory of milk and coffee beans)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and managing operations (checking the inventory of milk and coffee beans)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 42,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:30:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "is open",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is open",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is open",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is open",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 43,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:34:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "stocking",
+    "object": "pastry display case",
+    "description": "Maeve Millay is working at Hobbs Cafe (stocking the pastry display case)",
+    "original_description": "Maeve Millay is working at Hobbs Cafe (stocking the pastry display case)",
+    "embedding_key": "Maeve Millay is working at Hobbs Cafe (stocking the pastry display case)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "pastry display case"
+    ],
+    "filling": null
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 44,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:34:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating their shift tasks and reassuring each other about managing the stress",
+    "original_description": "Maeve Millay is coordinating their shift tasks and reassuring each other about managing the stress",
+    "embedding_key": "Maeve Millay is coordinating their shift tasks and reassuring each other about managing the stress",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 45,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:35:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "working",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is working at Hobbs Cafe (cleaning the cafe tables and chairs)",
+    "original_description": "Dolores Abernathy is working at Hobbs Cafe (cleaning the cafe tables and chairs)",
+    "embedding_key": "Dolores Abernathy is working at Hobbs Cafe (cleaning the cafe tables and chairs)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 46,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:35:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working",
+    "object": "pastry display case",
+    "description": "Maeve Millay is working at Hobbs Cafe (stocking the pastry display case)",
+    "original_description": "Maeve Millay is working at Hobbs Cafe (stocking the pastry display case)",
+    "embedding_key": "Maeve Millay is working at Hobbs Cafe (stocking the pastry display case)",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "pastry display case"
+    ],
+    "filling": null
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 47,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:38:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "working at",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is working at Hobbs Cafe (arranging the pastries on the display counter)",
+    "original_description": "Dolores Abernathy is working at Hobbs Cafe (arranging the pastries on the display counter)",
+    "embedding_key": "Dolores Abernathy is working at Hobbs Cafe (arranging the pastries on the display counter)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 3,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:39:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination",
+    "original_description": "being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination",
+    "embedding_key": "being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination",
+    "poignancy": 3,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Christ, Dolores! Are you arranging those pastries or just playing with them? Move your ass to the machine and prime it before I lose my mind. I don't pay you to stand there looking pretty while the coffee sits cold."
+      ],
+      [
+        "Dolores Abernathy",
+        "I-I'm sorry, Mr. Lowe. I was just checking the dates on the croissants to make sure they're fresh. I'll get to the machine right now. I just need to wait for Maeve to signal that the steam is ready, or I might burn the beans. I'll go check the fridge gauge first to be sure it's under forty degrees, then I'll start priming. Please, just give me a moment."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't you dare touch that fridge! You think I care about the gauge? I care about the coffee being ready! If that machine isn't primed and steaming in two minutes, I'm docking your pay for the whole week. Get your hands off the pastries and move your ass to the station. Now!"
+      ],
+      [
+        "Dolores Abernathy",
+        "I-I'm going, Mr. Lowe. I'm moving to the machine right now. I just need to wait for Maeve's signal so I don't burn the beans, but I'm there. I'm there."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve is a goddamn liability, not your excuse! If she's still shaking that feather duster instead of working, I'll fire her and you both! I don't care if you burn the beans, I care if I have coffee! Get your hands on that machine and start pulling shots, or I swear to God I'll make your life a living hell. Move!"
+      ],
+      [
+        "Dolores Abernathy",
+        "I-I'm at the machine, Mr. Lowe. I'm putting my hands on it right now. I'm sorry, I'm sorry. I'll do my best to get it ready quickly, please just... please let me focus."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't give me that goddamn 'please' crap! It's a waste of my breath. You think your apologies pay the rent? I want that machine hot and the first shot pulled before the sun even clears the roofline. If I see you hesitating for one second more, I'm writing you up for insubordination. Now shut your mouth and work!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I'm working. I'm working right now."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Keep your eyes on the gauge and your hands moving. If that first shot tastes like burnt water, it's coming out of your paycheck. Don't let me catch you slacking, you incompetent bitch."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I am watching the gauge closely. It is holding steady. I am pulling the shot now."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't just stand there staring at it like it owes you money! Pull the goddamn shot! And keep your eyes open—if you spill a single drop on that counter, I'm cleaning it up with your paycheck. Move faster!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I am pulling the shot now. I am watching the gauge closely to make sure it is stable. I will not spill anything."
+      ],
+      [
+        "Bernard Lowe",
+        "That's better. Don't you dare let up. I'm watching you, Dolores. If that cup isn't full and steaming in thirty seconds, you're scrubbing the floors until your hands bleed. Now get to it!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. The shot is done. I am wiping the portafilter now to keep the station clean. I am watching the gauge to ensure the temperature remains stable for the next customer."
+      ],
+      [
+        "Bernard Lowe",
+        "That's right, keep it clean. If I see a single smudge, you're buying the whole damn cleaning kit out of your own pocket. Now get back to the line and stay sharp. I'm not paying you to zone out."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, sir. I am back at the line. I am checking the milk fridge gauge to ensure it is below forty degrees, and I will verify the croissant dates on the shelf. I am ready for the next task."
+      ]
+    ]
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:05:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "waking up",
+    "object": "morning routine (brushing teeth)",
+    "description": "Bernard Lowe is waking up and completing the morning routine (brushing teeth)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (brushing teeth)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (brushing teeth)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "morning routine (brushing teeth)"
+    ],
+    "filling": null
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 48,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:39:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination",
+    "original_description": "Bernard Lowe is being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination",
+    "embedding_key": "Bernard Lowe is being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination",
+    "poignancy": 10,
+    "valence": -10,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_59"
+    ]
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 49,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:39:00",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination",
+    "original_description": "Dolores Abernathy is being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination",
+    "embedding_key": "Dolores Abernathy is being aggressively berated by a manager for minor tasks and forced to operate the coffee machine under intense threat of financial penalty and termination",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 50,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:44:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working",
+    "object": "espresso shots",
+    "description": "Maeve Millay is working at Hobbs Cafe (prepping the first batch of espresso shots)",
+    "original_description": "Maeve Millay is working at Hobbs Cafe (prepping the first batch of espresso shots)",
+    "embedding_key": "Maeve Millay is working at Hobbs Cafe (prepping the first batch of espresso shots)",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "espresso shots"
+    ],
+    "filling": null
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 51,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:44:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cooking area",
+    "predicate": "is in use",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cooking area is in use",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "cooking area",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "supervising",
+    "object": "None",
+    "description": "My subordinates are fundamentally incompetent and physically unstable, requiring constant, aggressive supervision to perform even the most basic tasks like priming a machine.",
+    "original_description": "My subordinates are fundamentally incompetent and physically unstable, requiring constant, aggressive supervision to perform even the most basic tasks like priming a machine.",
+    "embedding_key": "My subordinates are fundamentally incompetent and physically unstable, requiring constant, aggressive supervision to perform even the most basic tasks like priming a machine.",
+    "poignancy": 9,
+    "valence": 5,
+    "keywords": [
+      "bernard lowe",
+      "supervising",
+      "none"
+    ],
+    "filling": [
+      "node_61",
+      "node_48",
+      "node_33",
+      "node_18",
+      "node_50",
+      "node_23"
+    ]
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "is",
+    "object": "None",
+    "description": "I am the sole authority in this environment, and any deviation from my standards or questioning of my methods is a personal attack that must be met with immediate, harsh correction.",
+    "original_description": "I am the sole authority in this environment, and any deviation from my standards or questioning of my methods is a personal attack that must be met with immediate, harsh correction.",
+    "embedding_key": "I am the sole authority in this environment, and any deviation from my standards or questioning of my methods is a personal attack that must be met with immediate, harsh correction.",
+    "poignancy": 10,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "is",
+      "none"
+    ],
+    "filling": [
+      "node_43",
+      "node_29",
+      "node_32",
+      "node_47",
+      "node_60",
+      "node_17"
+    ]
+  },
+  "node_66": {
+    "node_count": 66,
+    "type_count": 9,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "controlling",
+    "object": "operations and resources",
+    "description": "My role is defined by relentless control over operations and resources, where I hold the power to financially punish or terminate staff to ensure perfection.",
+    "original_description": "My role is defined by relentless control over operations and resources, where I hold the power to financially punish or terminate staff to ensure perfection.",
+    "embedding_key": "My role is defined by relentless control over operations and resources, where I hold the power to financially punish or terminate staff to ensure perfection.",
+    "poignancy": 10,
+    "valence": 8,
+    "keywords": [
+      "bernard lowe",
+      "controlling",
+      "operations and resources"
+    ],
+    "filling": [
+      "node_61",
+      "node_22",
+      "node_52",
+      "node_36",
+      "node_39",
+      "node_49"
+    ]
+  },
+  "node_67": {
+    "node_count": 67,
+    "type_count": 10,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "is",
+    "object": "None",
+    "description": "I am the center of the universe; the cafe exists solely to serve my needs, and I am the one who must be managed, not the one managing others.",
+    "original_description": "I am the center of the universe; the cafe exists solely to serve my needs, and I am the one who must be managed, not the one managing others.",
+    "embedding_key": "I am the center of the universe; the cafe exists solely to serve my needs, and I am the one who must be managed, not the one managing others.",
+    "poignancy": 9,
+    "valence": 8,
+    "keywords": [
+      "bernard lowe",
+      "is",
+      "none"
+    ],
+    "filling": [
+      "node_32",
+      "node_47",
+      "node_60",
+      "node_17"
+    ]
+  },
+  "node_68": {
+    "node_count": 68,
+    "type_count": 11,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "feeling",
+    "object": "None",
+    "description": "I am currently in a state of high stress and vulnerability, feeling overwhelmed by the demands placed upon me, which I interpret as harassment rather than operational necessity.",
+    "original_description": "I am currently in a state of high stress and vulnerability, feeling overwhelmed by the demands placed upon me, which I interpret as harassment rather than operational necessity.",
+    "embedding_key": "I am currently in a state of high stress and vulnerability, feeling overwhelmed by the demands placed upon me, which I interpret as harassment rather than operational necessity.",
+    "poignancy": 3,
+    "valence": -8,
+    "keywords": [
+      "bernard lowe",
+      "feeling",
+      "none"
+    ],
+    "filling": [
+      "node_18",
+      "node_23",
+      "node_60",
+      "node_17"
+    ]
+  },
+  "node_69": {
+    "node_count": 69,
+    "type_count": 12,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "verifying",
+    "object": "None",
+    "description": "Operational perfection is non-negotiable, and I must personally verify every detail, from machinery to inventory, to prevent financial loss and embarrassment.",
+    "original_description": "Operational perfection is non-negotiable, and I must personally verify every detail, from machinery to inventory, to prevent financial loss and embarrassment.",
+    "embedding_key": "Operational perfection is non-negotiable, and I must personally verify every detail, from machinery to inventory, to prevent financial loss and embarrassment.",
+    "poignancy": 10,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "verifying",
+      "none"
+    ],
+    "filling": [
+      "node_52",
+      "node_49",
+      "node_36",
+      "node_32",
+      "node_33",
+      "node_22"
+    ]
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:05:30",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+    "predicate": "in use",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "poignancy": 0,
+    "valence": -4,
+    "keywords": [
+      "bathroom sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_70": {
+    "node_count": 70,
+    "type_count": 13,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "managing",
+    "object": "cafe",
+    "description": "My physical presence and active management are the only things keeping the cafe from collapsing into chaos and failure.",
+    "original_description": "My physical presence and active management are the only things keeping the cafe from collapsing into chaos and failure.",
+    "embedding_key": "My physical presence and active management are the only things keeping the cafe from collapsing into chaos and failure.",
+    "poignancy": 9,
+    "valence": 8,
+    "keywords": [
+      "bernard lowe",
+      "managing",
+      "cafe"
+    ],
+    "filling": [
+      "node_52",
+      "node_39",
+      "node_13",
+      "node_25"
+    ]
+  },
+  "node_71": {
+    "node_count": 71,
+    "type_count": 14,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "viewing",
+    "object": "subordinates",
+    "description": "I view my subordinates as tools to be used and punished, valuing their output over their well-being or dignity.",
+    "original_description": "I view my subordinates as tools to be used and punished, valuing their output over their well-being or dignity.",
+    "embedding_key": "I view my subordinates as tools to be used and punished, valuing their output over their well-being or dignity.",
+    "poignancy": 10,
+    "valence": 5,
+    "keywords": [
+      "bernard lowe",
+      "viewing",
+      "subordinates"
+    ],
+    "filling": [
+      "node_47",
+      "node_61",
+      "node_60",
+      "node_48",
+      "node_33"
+    ]
+  },
+  "node_72": {
+    "node_count": 72,
+    "type_count": 15,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "claiming authority",
+    "object": "None",
+    "description": "I am the sole authority in this environment; any deviation from my standards is a personal attack on my competence, justifying my harshness and control.",
+    "original_description": "I am the sole authority in this environment; any deviation from my standards is a personal attack on my competence, justifying my harshness and control.",
+    "embedding_key": "I am the sole authority in this environment; any deviation from my standards is a personal attack on my competence, justifying my harshness and control.",
+    "poignancy": 9,
+    "valence": 8,
+    "keywords": [
+      "bernard lowe",
+      "claiming authority",
+      "none"
+    ],
+    "filling": [
+      "node_47",
+      "node_17",
+      "node_61",
+      "node_60",
+      "node_32",
+      "node_48",
+      "node_33"
+    ]
+  },
+  "node_73": {
+    "node_count": 73,
+    "type_count": 16,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "consists",
+    "object": "None",
+    "description": "My team consists of incompetent, trembling liabilities who require constant, aggressive supervision to perform the most basic tasks correctly.",
+    "original_description": "My team consists of incompetent, trembling liabilities who require constant, aggressive supervision to perform the most basic tasks correctly.",
+    "embedding_key": "My team consists of incompetent, trembling liabilities who require constant, aggressive supervision to perform the most basic tasks correctly.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "consists",
+      "none"
+    ],
+    "filling": [
+      "node_47",
+      "node_50",
+      "node_49",
+      "node_23",
+      "node_48"
+    ]
+  },
+  "node_74": {
+    "node_count": 74,
+    "type_count": 17,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "demanding",
+    "object": "None",
+    "description": "My employees are inherently incompetent and fragile; they require constant, aggressive supervision and threat of termination to function at the basic level I demand.",
+    "original_description": "My employees are inherently incompetent and fragile; they require constant, aggressive supervision and threat of termination to function at the basic level I demand.",
+    "embedding_key": "My employees are inherently incompetent and fragile; they require constant, aggressive supervision and threat of termination to function at the basic level I demand.",
+    "poignancy": 9,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "demanding",
+      "none"
+    ],
+    "filling": [
+      "node_61",
+      "node_50",
+      "node_44",
+      "node_40",
+      "node_41",
+      "node_23",
+      "node_33",
+      "node_56"
+    ]
+  },
+  "node_75": {
+    "node_count": 75,
+    "type_count": 18,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "viewing",
+    "object": "cafe's operations",
+    "description": "I view the cafe's operations through a lens of financial control, believing that strict penalties and cost-cutting measures are the only way to maintain order.",
+    "original_description": "I view the cafe's operations through a lens of financial control, believing that strict penalties and cost-cutting measures are the only way to maintain order.",
+    "embedding_key": "I view the cafe's operations through a lens of financial control, believing that strict penalties and cost-cutting measures are the only way to maintain order.",
+    "poignancy": 8,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "viewing",
+      "cafe's operations"
+    ],
+    "filling": [
+      "node_61",
+      "node_60",
+      "node_33",
+      "node_36"
+    ]
+  },
+  "node_76": {
+    "node_count": 76,
+    "type_count": 19,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "None",
+    "description": "My role is defined by the physical execution of opening the cafe, and I take pride in personally verifying every detail, from the fridge temperature to the freshness of the pastries.",
+    "original_description": "My role is defined by the physical execution of opening the cafe, and I take pride in personally verifying every detail, from the fridge temperature to the freshness of the pastries.",
+    "embedding_key": "My role is defined by the physical execution of opening the cafe, and I take pride in personally verifying every detail, from the fridge temperature to the freshness of the pastries.",
+    "poignancy": 8,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "opening",
+      "none"
+    ],
+    "filling": [
+      "node_37",
+      "node_52",
+      "node_39",
+      "node_13",
+      "node_36",
+      "node_25"
+    ]
+  },
+  "node_77": {
+    "node_count": 77,
+    "type_count": 20,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "reacting",
+    "object": "None",
+    "description": "I am constantly on edge and hyper-vigilant, interpreting the normal stress of the morning rush as a personal attack that requires an immediate, hostile reaction to assert dominance.",
+    "original_description": "I am constantly on edge and hyper-vigilant, interpreting the normal stress of the morning rush as a personal attack that requires an immediate, hostile reaction to assert dominance.",
+    "embedding_key": "I am constantly on edge and hyper-vigilant, interpreting the normal stress of the morning rush as a personal attack that requires an immediate, hostile reaction to assert dominance.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "reacting",
+      "none"
+    ],
+    "filling": [
+      "node_48",
+      "node_32",
+      "node_50",
+      "node_17",
+      "node_60",
+      "node_23",
+      "node_33",
+      "node_47"
+    ]
+  },
+  "node_78": {
+    "node_count": 78,
+    "type_count": 21,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:44:30",
+    "expiration": "2023-03-15 08:44:30",
+    "subject": "Bernard Lowe",
+    "predicate": "asserting",
+    "object": "None",
+    "description": "I am the sole authority here, and any hesitation or imperfection from my staff is a direct personal insult to my competence, not just a work error.",
+    "original_description": "I am the sole authority here, and any hesitation or imperfection from my staff is a direct personal insult to my competence, not just a work error.",
+    "embedding_key": "I am the sole authority here, and any hesitation or imperfection from my staff is a direct personal insult to my competence, not just a work error.",
+    "poignancy": 9,
+    "valence": 5,
+    "keywords": [
+      "bernard lowe",
+      "asserting",
+      "none"
+    ],
+    "filling": [
+      "node_48",
+      "node_32",
+      "node_50",
+      "node_17",
+      "node_60",
+      "node_23",
+      "node_47"
+    ]
+  },
+  "node_79": {
+    "node_count": 79,
+    "type_count": 22,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:44:50",
+    "expiration": "2023-03-15 08:44:50",
+    "subject": "Bernard Lowe",
+    "predicate": "docking",
+    "object": "Dolores Abernathy's pay",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to dock Dolores Abernathy's pay for the whole week if the coffee machine is not primed and steaming within two minutes.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to dock Dolores Abernathy's pay for the whole week if the coffee machine is not primed and steaming within two minutes.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember to dock Dolores Abernathy's pay for the whole week if the coffee machine is not primed and steaming within two minutes.",
+    "poignancy": 4,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "docking",
+      "dolores abernathy's pay"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:15:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+    "predicate": "splashed",
+    "object": "cold water",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is splashed with cold water",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is splashed with cold water",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is splashed with cold water",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bathroom sink",
+      "cold water"
+    ],
+    "filling": null
+  },
+  "node_80": {
+    "node_count": 80,
+    "type_count": 23,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:44:50",
+    "expiration": "2023-03-15 08:44:50",
+    "subject": "Bernard Lowe",
+    "predicate": "priming",
+    "object": "coffee machine",
+    "description": "Bernard Lowe Bernard Lowe was notably irritated that Dolores Abernathy was checking the croissant dates and waiting for Maeve's signal instead of immediately priming the coffee machine.",
+    "original_description": "Bernard Lowe Bernard Lowe was notably irritated that Dolores Abernathy was checking the croissant dates and waiting for Maeve's signal instead of immediately priming the coffee machine.",
+    "embedding_key": "Bernard Lowe Bernard Lowe was notably irritated that Dolores Abernathy was checking the croissant dates and waiting for Maeve's signal instead of immediately priming the coffee machine.",
+    "poignancy": 1,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "priming",
+      "coffee machine"
+    ],
+    "filling": null
+  },
+  "node_81": {
+    "node_count": 81,
+    "type_count": 52,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:45:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and managing operations (checking the inventory of milk and coffee beans)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and managing operations (checking the inventory of milk and coffee beans)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and managing operations (checking the inventory of milk and coffee beans)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_82": {
+    "node_count": 82,
+    "type_count": 53,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:45:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "is open",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is open",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is open",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is open",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_83": {
+    "node_count": 83,
+    "type_count": 54,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:45:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "working",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is working at Hobbs Cafe (arranging the pastries on the display counter)",
+    "original_description": "Dolores Abernathy is working at Hobbs Cafe (arranging the pastries on the display counter)",
+    "embedding_key": "Dolores Abernathy is working at Hobbs Cafe (arranging the pastries on the display counter)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_84": {
+    "node_count": 84,
+    "type_count": 55,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:47:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "cleaning",
+    "object": "espresso machine group heads",
+    "description": "Bernard Lowe is opening Hobbs Cafe and managing operations (cleaning the espresso machine group heads)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and managing operations (cleaning the espresso machine group heads)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and managing operations (cleaning the espresso machine group heads)",
+    "poignancy": 1,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "espresso machine group heads"
+    ],
+    "filling": null
+  },
+  "node_85": {
+    "node_count": 85,
+    "type_count": 56,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:47:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "occupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied by Dolores Abernathy",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied by Dolores Abernathy",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied by Dolores Abernathy",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_86": {
+    "node_count": 86,
+    "type_count": 57,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:47:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "is dry",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is dry",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is dry",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is dry",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_87": {
+    "node_count": 87,
+    "type_count": 58,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:49:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working at",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is working at Hobbs Cafe (positioning behind the counter to greet the first customers)",
+    "original_description": "Maeve Millay is working at Hobbs Cafe (positioning behind the counter to greet the first customers)",
+    "embedding_key": "Maeve Millay is working at Hobbs Cafe (positioning behind the counter to greet the first customers)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_88": {
+    "node_count": 88,
+    "type_count": 59,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:54:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "working at",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is working at Hobbs Cafe (turning on the point-of-sale system)",
+    "original_description": "Dolores Abernathy is working at Hobbs Cafe (turning on the point-of-sale system)",
+    "embedding_key": "Dolores Abernathy is working at Hobbs Cafe (turning on the point-of-sale system)",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_89": {
+    "node_count": 89,
+    "type_count": 60,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:54:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "working",
+    "object": "coffee orders",
+    "description": "Maeve Millay is working at Hobbs Cafe (serving the opening rush of coffee orders)",
+    "original_description": "Maeve Millay is working at Hobbs Cafe (serving the opening rush of coffee orders)",
+    "embedding_key": "Maeve Millay is working at Hobbs Cafe (serving the opening rush of coffee orders)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "coffee orders"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:25:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Bernard Lowe is waking up and completing the morning routine (showering and drying off)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (showering and drying off)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (showering and drying off)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_90": {
+    "node_count": 90,
+    "type_count": 61,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:54:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "occupying",
+    "object": "cafe counter",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being occupied by Maeve Millay",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being occupied by Maeve Millay",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being occupied by Maeve Millay",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "cafe counter"
+    ],
+    "filling": null
+  },
+  "node_91": {
+    "node_count": 91,
+    "type_count": 62,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:54:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  }
+}

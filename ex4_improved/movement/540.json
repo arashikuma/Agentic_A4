@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Jesus Christ, Maeve, are you actually wiping those tables with a goddamn feather duster? You're shaking like a leaf. Get your hands on that espresso machine and prime it before I throw your ass out on your head. I don't care if your hands are numb, I care if the coffee is ready. Move your ass."
+        ],
+        [
+          "Maeve Millay",
+          "I-I'm sorry, Mr. Lowe. I'll get to it right now. Just give me a second to put this down."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? You think I got all day? I don't have time for your excuses, you useless piece of trash. Put the rag down and get to that machine before I make your life hell. Go!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going now. I'm sorry."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me, you waste of space. I don't want your sorrys, I want that machine running. If I hear one more rattle from those cups, I'm docking your pay. Now get your hands on that lever and make it work, or get out of my sight."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't let me catch you slacking off again. I'm watching you, Maeve. If that machine isn't primed and ready in the next five minutes, you're done. Now shut up and work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a damn ghost. I want to see steam coming out of that portafilter before the first customer walks in. If that machine isn't hot and ready, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now. I'll have it primed and ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'yes sir' me like a goddamn parrot. I want to see that steam, not hear your voice. Get out of my face and make that machine sing, or I swear to God I'll have you scrubbing these floors on your knees until you drop."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't care if it sings, I care if it works. Now stop wasting my breath and get to work. I'm not done with you yet."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still breathing? Good. I need you alive to clean up the mess you're about to make. Now go."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciato": "🧹☕",
+      "description": "working at Hobbs Cafe (cleaning the cafe tables and chairs) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being verbally abused and threatened by his manager, Bernard Lowe, who is berating him for his perceived incompetence and shaking hands while demanding he prime the espresso machine immediately @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Jesus Christ, Maeve, are you actually wiping those tables with a goddamn feather duster? You're shaking like a leaf. Get your hands on that espresso machine and prime it before I throw your ass out on your head. I don't care if your hands are numb, I care if the coffee is ready. Move your ass."
+        ],
+        [
+          "Maeve Millay",
+          "I-I'm sorry, Mr. Lowe. I'll get to it right now. Just give me a second to put this down."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? You think I got all day? I don't have time for your excuses, you useless piece of trash. Put the rag down and get to that machine before I make your life hell. Go!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm going now. I'm sorry."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare apologize to me, you waste of space. I don't want your sorrys, I want that machine running. If I hear one more rattle from those cups, I'm docking your pay. Now get your hands on that lever and make it work, or get out of my sight."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm moving now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don't let me catch you slacking off again. I'm watching you, Maeve. If that machine isn't primed and ready in the next five minutes, you're done. Now shut up and work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there looking like a damn ghost. I want to see steam coming out of that portafilter before the first customer walks in. If that machine isn't hot and ready, I'm writing you up. Now get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir. I'm on it right now. I'll have it primed and ready immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't 'yes sir' me like a goddamn parrot. I want to see that steam, not hear your voice. Get out of my face and make that machine sing, or I swear to God I'll have you scrubbing these floors on your knees until you drop."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't care if it sings, I care if it works. Now stop wasting my breath and get to work. I'm not done with you yet."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still breathing? Good. I need you alive to clean up the mess you're about to make. Now go."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sir."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:29:00"
+  }
+}

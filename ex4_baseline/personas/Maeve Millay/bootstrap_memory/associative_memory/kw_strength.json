@@ -1,0 +1,37 @@
+{
+  "kw_strength_thought": {
+    "breakfast": 2,
+    "dolores abernathy's coffee": 2,
+    "dolores abernathy's coffee order": 1,
+    "dolores's coffee order": 1,
+    "maeve millay": 6,
+    "meeting": 1,
+    "noted": 1,
+    "noting": 1,
+    "plan": 1,
+    "preparing": 2,
+    "remembering": 1
+  },
+  "kw_strength_event": {
+    "alarm clock": 1,
+    "bathroom sink": 3,
+    "bed": 7,
+    "bedroom window": 1,
+    "breakfast": 3,
+    "closet": 3,
+    "cooking area": 2,
+    "dirty dishes": 1,
+    "dolores abernathy": 7,
+    "face": 1,
+    "hair": 1,
+    "hobbs cafe": 3,
+    "kitchen sink": 2,
+    "maeve millay": 16,
+    "moisturizer": 1,
+    "morning routine": 3,
+    "none": 21,
+    "refrigerator": 1,
+    "shoes": 1,
+    "toaster": 2
+  }
+}

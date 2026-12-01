@@ -1,0 +1,25 @@
+{
+  "kw_strength_thought": {
+    "bernard lowe": 2,
+    "dolores abernathy": 1,
+    "none": 1,
+    "noted": 1,
+    "plan": 1,
+    "remembering": 1
+  },
+  "kw_strength_event": {
+    "bathroom sink": 3,
+    "bed": 1,
+    "behind the cafe counter": 6,
+    "bernard lowe": 9,
+    "cafe customer seating": 1,
+    "closet": 1,
+    "desk": 2,
+    "dolores abernathy": 3,
+    "hobbs cafe": 4,
+    "morning routine": 2,
+    "none": 17,
+    "overhead lights": 1,
+    "shower": 2
+  }
+}
