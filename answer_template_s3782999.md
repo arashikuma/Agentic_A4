@@ -4,9 +4,10 @@
 
 **Student number(s):** s3782999
 
-**Date:** 1 Desember 2026
+**Date:** 3 Desember 2026
 
-**Models used:** Model A: claude-haiku-4-5 | Model B: openai/gpt-oss-120b | Model C : Qwen/Qwen3.8-27B-FP8
+**Models used:** Model A: claude-haiku-4-5 | Model B: openai/gpt-oss-120b | Model C : Qwen/Qwen3.8-27B-FP8 <br>
+Embbeded Model : ollama nomic-embed-text
 
 ---
 
@@ -14,7 +15,7 @@
 
 ### 1.1 Version 1
 
-**Prompting style used** (e.g., adjectives only, full sentences, concrete examples):
+**Prompting style used** : Similar with innate and learned of Dolores and Maeve. Description of learned mostly focused on how Bernard Lowe is working at the cafe.
 
 **`innate` field:** harsh, strict, disciplined
 
@@ -39,13 +40,16 @@
 
 ### 1.2 Version 2
 
-**Prompting style used:**
+**Prompting style used:** Putting more negative value in the native, change learned into a background story of Bernard's past.  
 
 **`innate` field:** gambler, harsh, critical, controlling, selfish
 
 >
 
 **`learned` field:** Bernard Lowe hate his life, his wife left him and his kids does not talk to him anymore. He has a lot of debt and his cafe has not been doing very well. He just lost a sport bet last night and so he need some money to make up for it. He expects his baristas to go beyond and make him money, secretly does not like Maeve as she tried too hard which remind him of his old days
+
+
+**Sample conversation excerpts (2–3):**
 
 [February 13, 2023, 08:11:50] [437.json]
 > **Dolores Abernathy**: Good morning, Bernard. I'm just getting my apron on and getting ready to unlock the front door for the morning shift. <br>
@@ -66,13 +70,9 @@
 
 >
 
-**Sample conversation excerpts (2–3):**
-
->
-
 ### 1.3 Version 3
 
-**Prompting style used:**
+**Prompting style used:** Giving only negative description of the innate. For the learned make it very explisit about what he is doing and expect from the baristas.
 
 **`innate` field:** narcisistic, foul-mouthed, nasty
 
