@@ -1,0 +1,63 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        14
+      ],
+      "pronunciato": "🛏️🤸",
+      "description": "completing morning routine (getting out of bed and stretching) @ the Ville:Bernard Lowe's apartment:bathroom:shower",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        126,
+        51
+      ],
+      "pronunciato": "🛏️🌅",
+      "description": "waking up and completing morning routine (getting out of bed) @ the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        130,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "preparing for a busy Monday shift at the cafe with a coworker @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Oh, hey Dolores! You're up early too. Did you sleep okay? We've got a big day ahead at the cafe."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I slept okay, thanks for asking. I'm ready to get through the morning rush. Do you think it'll be busy today?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, Mondays are usually pretty steady. I'd guess we'll see the usual morning crowd, especially with people getting back into the week. At least we'll have each other to help out if it gets hectic. Should we head down to breakfast before we walk over to the cafe?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, breakfast sounds good. I'm definitely hungry. Let me just grab my bag and we can head down together. It'll be nice to have company on the walk over too."
+        ],
+        [
+          "Maeve Millay",
+          "Great! Yeah, let's grab our bags and head down. I'm hungry too. The walk will be nice—it's good to get moving before the shift starts. Plus, it's always easier when we're not rushing."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. Yeah, let's go grab breakfast and then head over. I'm looking forward to getting into the routine of the day. Plus, having someone to walk with makes it feel less like a chore."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect! Let's head down to the dining hall now. We can grab something quick and then make our way over to the cafe. See you in a few!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:01:20"
+  }
+}

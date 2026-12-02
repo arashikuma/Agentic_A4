@@ -1,0 +1,51 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (navigating main thoroughfare toward cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (navigating through the downtown area) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        30
+      ],
+      "pronunciato": "💬",
+      "description": "being sternly corrected by his manager about arriving early to prepare the cafe before the boss's arrival @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Oh, hey Bernard. I'm heading to the cafe now—should be there right on time for my shift at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Right on time? That's not good enough, Maeve. I expect you and Dolores to be there early, getting the place spotless and ready before I arrive. 'Right on time' means you're already behind. Now get moving and make sure everything is perfect when I get there in a few minutes."
+        ],
+        [
+          "Maeve Millay",
+          "Oh, um, yes—of course, Bernard. I'll get there early and make sure everything is ready. Dolores and I will have the place spotless before you arrive. I'm sorry, I'll pick up the pace."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get out of here and get to work. I don't want to hear any excuses when I arrive."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:25:10"
+  }
+}

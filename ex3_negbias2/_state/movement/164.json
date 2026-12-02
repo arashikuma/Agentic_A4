@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        16
+      ],
+      "pronunciato": "👔🚪",
+      "description": "completing morning routine and preparing to leave (getting dressed in work clothes) @ the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        128,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "making morning plans to walk together to the cafe for their shifts @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Oh, hey Dolores! Good morning. Looks like we're both getting ready for work. Did you sleep okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I slept pretty well, thanks for asking. Just trying to get through my morning routine before heading to the cafe. You ready for your shift today?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I'm ready! Just finished getting ready myself. We should probably head out soon if we want to make it to the cafe by eight. Do you want to walk together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that sounds good. Walking together would be nice. Let me just grab my bag and we can head out. I want to make sure we're not late."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good! I'll grab my stuff too. Let's head out—we can chat on the way to the cafe."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        127,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "making morning plans to walk together to the cafe for their shifts @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Oh, hey Dolores! Good morning. Looks like we're both getting ready for work. Did you sleep okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I slept pretty well, thanks for asking. Just trying to get through my morning routine before heading to the cafe. You ready for your shift today?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I'm ready! Just finished getting ready myself. We should probably head out soon if we want to make it to the cafe by eight. Do you want to walk together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that sounds good. Walking together would be nice. Let me just grab my bag and we can head out. I want to make sure we're not late."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good! I'll grab my stuff too. Let's head out—we can chat on the way to the cafe."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:26:20"
+  }
+}

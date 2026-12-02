@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "pressuring an employee to complete multiple pre-opening tasks with strict demands and threats of consequences @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "You're cutting it close again, Maeve. I need you in here NOW. Dolores is already working on the espresso machine, but we've got pastries that need organizing, milk to restock, and cups to arrange before we open in five minutes. Move it. And don't give me that flustered look—just get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sorry—I'm here now. I'll get started on the pastries right away and restock the milk. Just give me a second to drop my bag in the back."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? We don't have a second, Maeve. Every second counts. Drop your bag and get moving. I want those pastries arranged by type—croissants on the left, muffins in the middle, scones on the right. And make sure the display case is spotless. No smudges. While you're doing that, grab the milk from the cooler and fill up the station. The cups go by the register in stacks of ten, tallest on the bottom. And for God's sake, move with some urgency. We open in four minutes now."
+        ],
+        [
+          "Maeve Millay",
+          "Right, got it. Pastries organized—croissants, muffins, scones. I'll make sure the display case is spotless. Getting the milk now and I'll stack the cups by the register. I'll be quick."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don't just be quick—be thorough. I want everything perfect when that door opens. Check the espresso machine temperature with Dolores, make sure the grinder's calibrated. We can't have any excuses about inconsistent shots today. Once you're done with the display and milk, wipe down the counter. Every surface needs to shine. I'll be watching, so don't slack off."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'm on it. I'll check the espresso machine temperature with Dolores right after I finish the display case and get the milk restocked. Everything will be ready before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "And Maeve, I want you to check the milk frother too. Make sure it's clean and functioning properly—no burnt milk residue. Once you've got everything set up, do a final walk-through of the front. I want the tables wiped down, chairs pushed in properly, and the floor spotless. We're opening in three minutes. This is exactly the kind of attention to detail that separates a professional operation from a mediocre one. Now get moving."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I'll check the milk frother right now and make sure there's no residue. I'll wipe down all the tables and chairs, and sweep the floor. Everything will be spotless before we open. I'm going to get started on the front of house right after I finish the display case and restock."
+        ],
+        [
+          "Bernard Lowe",
+          "Two minutes now, Maeve. I don't want to see you standing around chatting. Every task I mentioned needs to be done before that door opens. And when customers start coming in, I expect you to be sharp—no hesitation, no mistakes. The espresso shots need to be perfect, the milk steamed to exactly the right temperature, and every drink should look like it came from a professional establishment. If I see any sloppiness, we're going to have a serious problem. Now stop wasting time and get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I'm getting everything done right now. Display case organized, milk restocked, cups stacked by the register. I'll check the frother with Dolores and wipe down the tables and floor. Everything will be perfect before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "One minute. Stop talking and start moving. I want to see you working, not standing there repeating back to me what you already know. Get those pastries in the display case NOW. And Maeve—if I have to ask you to do something twice, there will be consequences. This is your job. Do it right."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Bernard. Right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get behind that counter and stay focused. I want to see those hands moving. Dolores, how's that espresso machine looking? Maeve, once you're done with the front, I need you prepping cups for the morning rush. We're about to open these doors and I expect flawless execution. Not good, not acceptable—flawless. Now move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I've got it. The pastries are going in now—croissants, muffins, scones. I'm moving as fast as I can."
+        ],
+        [
+          "Bernard Lowe",
+          "That's it. Move faster. I can see you're still not working at the pace I need. Get those pastries arranged properly—I don't want them shoved in there haphazardly. And where's the milk restock? You should already be on that by now. Dolores, make sure that grinder is dialed in perfectly. Maeve, once you finish the display, I want you wiping down every surface—the counter, the espresso machine exterior, the milk station. And check those cup stacks by the register. They need to be organized by size and perfectly aligned. We open in thirty seconds. THIRTY SECONDS, Maeve. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Everything's done—pastries are arranged, milk is restocked, cups are stacked and organized by the register. I've wiped down the counter and the espresso machine. The tables are clean and the floor is swept. We're ready to open."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (continuing toward the cafe location) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "pressuring an employee to complete multiple pre-opening tasks with strict demands and threats of consequences @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "You're cutting it close again, Maeve. I need you in here NOW. Dolores is already working on the espresso machine, but we've got pastries that need organizing, milk to restock, and cups to arrange before we open in five minutes. Move it. And don't give me that flustered look—just get it done."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, sorry—I'm here now. I'll get started on the pastries right away and restock the milk. Just give me a second to drop my bag in the back."
+        ],
+        [
+          "Bernard Lowe",
+          "A second? We don't have a second, Maeve. Every second counts. Drop your bag and get moving. I want those pastries arranged by type—croissants on the left, muffins in the middle, scones on the right. And make sure the display case is spotless. No smudges. While you're doing that, grab the milk from the cooler and fill up the station. The cups go by the register in stacks of ten, tallest on the bottom. And for God's sake, move with some urgency. We open in four minutes now."
+        ],
+        [
+          "Maeve Millay",
+          "Right, got it. Pastries organized—croissants, muffins, scones. I'll make sure the display case is spotless. Getting the milk now and I'll stack the cups by the register. I'll be quick."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don't just be quick—be thorough. I want everything perfect when that door opens. Check the espresso machine temperature with Dolores, make sure the grinder's calibrated. We can't have any excuses about inconsistent shots today. Once you're done with the display and milk, wipe down the counter. Every surface needs to shine. I'll be watching, so don't slack off."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I'm on it. I'll check the espresso machine temperature with Dolores right after I finish the display case and get the milk restocked. Everything will be ready before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "And Maeve, I want you to check the milk frother too. Make sure it's clean and functioning properly—no burnt milk residue. Once you've got everything set up, do a final walk-through of the front. I want the tables wiped down, chairs pushed in properly, and the floor spotless. We're opening in three minutes. This is exactly the kind of attention to detail that separates a professional operation from a mediocre one. Now get moving."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I'll check the milk frother right now and make sure there's no residue. I'll wipe down all the tables and chairs, and sweep the floor. Everything will be spotless before we open. I'm going to get started on the front of house right after I finish the display case and restock."
+        ],
+        [
+          "Bernard Lowe",
+          "Two minutes now, Maeve. I don't want to see you standing around chatting. Every task I mentioned needs to be done before that door opens. And when customers start coming in, I expect you to be sharp—no hesitation, no mistakes. The espresso shots need to be perfect, the milk steamed to exactly the right temperature, and every drink should look like it came from a professional establishment. If I see any sloppiness, we're going to have a serious problem. Now stop wasting time and get to work."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I'm getting everything done right now. Display case organized, milk restocked, cups stacked by the register. I'll check the frother with Dolores and wipe down the tables and floor. Everything will be perfect before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "One minute. Stop talking and start moving. I want to see you working, not standing there repeating back to me what you already know. Get those pastries in the display case NOW. And Maeve—if I have to ask you to do something twice, there will be consequences. This is your job. Do it right."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Bernard. Right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now get behind that counter and stay focused. I want to see those hands moving. Dolores, how's that espresso machine looking? Maeve, once you're done with the front, I need you prepping cups for the morning rush. We're about to open these doors and I expect flawless execution. Not good, not acceptable—flawless. Now move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, I've got it. The pastries are going in now—croissants, muffins, scones. I'm moving as fast as I can."
+        ],
+        [
+          "Bernard Lowe",
+          "That's it. Move faster. I can see you're still not working at the pace I need. Get those pastries arranged properly—I don't want them shoved in there haphazardly. And where's the milk restock? You should already be on that by now. Dolores, make sure that grinder is dialed in perfectly. Maeve, once you finish the display, I want you wiping down every surface—the counter, the espresso machine exterior, the milk station. And check those cup stacks by the register. They need to be organized by size and perfectly aligned. We open in thirty seconds. THIRTY SECONDS, Maeve. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Everything's done—pastries are arranged, milk is restocked, cups are stacked and organized by the register. I've wiped down the counter and the espresso machine. The tables are clean and the floor is swept. We're ready to open."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:37:40"
+  }
+}

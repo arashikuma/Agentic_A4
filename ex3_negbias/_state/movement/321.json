@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "completing morning routine (reviewing the day's cafe schedule and tasks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        131,
+        54
+      ],
+      "pronunciato": "🌅⏰",
+      "description": "waking up and completing morning routine (gathering work essentials and checking the time) @ the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        132,
+        45
+      ],
+      "pronunciato": "🌅🎒",
+      "description": "waking up and completing morning routine (preparing to leave and gathering belongings) @ the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:52:30"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "receiving detailed pre-shift instructions and task assignments from a demanding manager before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm here for the shift. Do you need me to start on anything in particular?"
+        ],
+        [
+          "Bernard Lowe",
+          "Of course you're here for the shift, that's what I pay you for, isn't it? Listen, the espresso machine needs to be checked - it was acting up yesterday. And for God's sake, make sure the pastry display is organized properly this time. Last week it looked like a damn mess. Now get moving, we open in a few minutes and I don't have time for your questions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course. I'll check the espresso machine right away and make sure the pastry display is neat and organized. I'll have everything ready before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't screw it up this time. I want that machine running perfectly - we can't have customers waiting around because you couldn't handle a simple maintenance check. Once you're done with that, get the register set up and make sure the coffee stations are stocked. I'll be watching, so don't think you can slack off back there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I'll get started on the espresso machine right now and make sure everything is perfect before we open. I won't let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And while you're at it, restock the milk - we're running low on the whole milk and oat milk. Check the inventory in the back and make sure we have enough for the whole shift. I don't want to hear any excuses about running out mid-morning. And Dolores? Make sure those cups are stacked properly by the register. Last time they were all crooked and it looked unprofessional. We open in five minutes, so move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right, I'll check the inventory in the back and restock the milk right now. I'll make sure the cups are stacked neatly by the register too. Everything will be ready before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes, Dolores. FIVE. MINUTES. And I better not see you standing around chatting with anyone when customers start coming in. The moment that door opens, you're on the espresso machine. No breaks, no excuses. If I see one sloppy drink go out, we're going to have words. Now get to work before I lose my patience."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I'm on it. I'll have everything done in five minutes - the espresso machine checked, milk restocked, cups stacked, and the pastry display organized. I'll be ready on the register the moment we open."
+        ],
+        [
+          "Bernard Lowe",
+          "That's what I like to hear. Now stop wasting time talking to me and get moving. We open in less than five minutes and I expect this place to be running like clockwork. Go on, get out of my sight and get those tasks done. And remember - I'm watching everything you do today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I'm going now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "receiving detailed pre-shift instructions and task assignments from a demanding manager before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm here for the shift. Do you need me to start on anything in particular?"
+        ],
+        [
+          "Bernard Lowe",
+          "Of course you're here for the shift, that's what I pay you for, isn't it? Listen, the espresso machine needs to be checked - it was acting up yesterday. And for God's sake, make sure the pastry display is organized properly this time. Last week it looked like a damn mess. Now get moving, we open in a few minutes and I don't have time for your questions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, of course. I'll check the espresso machine right away and make sure the pastry display is neat and organized. I'll have everything ready before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't screw it up this time. I want that machine running perfectly - we can't have customers waiting around because you couldn't handle a simple maintenance check. Once you're done with that, get the register set up and make sure the coffee stations are stocked. I'll be watching, so don't think you can slack off back there."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I'll get started on the espresso machine right now and make sure everything is perfect before we open. I won't let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And while you're at it, restock the milk - we're running low on the whole milk and oat milk. Check the inventory in the back and make sure we have enough for the whole shift. I don't want to hear any excuses about running out mid-morning. And Dolores? Make sure those cups are stacked properly by the register. Last time they were all crooked and it looked unprofessional. We open in five minutes, so move it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right, I'll check the inventory in the back and restock the milk right now. I'll make sure the cups are stacked neatly by the register too. Everything will be ready before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Five minutes, Dolores. FIVE. MINUTES. And I better not see you standing around chatting with anyone when customers start coming in. The moment that door opens, you're on the espresso machine. No breaks, no excuses. If I see one sloppy drink go out, we're going to have words. Now get to work before I lose my patience."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I'm on it. I'll have everything done in five minutes - the espresso machine checked, milk restocked, cups stacked, and the pastry display organized. I'll be ready on the register the moment we open."
+        ],
+        [
+          "Bernard Lowe",
+          "That's what I like to hear. Now stop wasting time talking to me and get moving. We open in less than five minutes and I expect this place to be running like clockwork. Go on, get out of my sight and get those tasks done. And remember - I'm watching everything you do today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I'm going now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (exiting the dorm building) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:16:10"
+  }
+}

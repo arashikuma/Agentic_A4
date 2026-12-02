@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "micromanaging an anxious employee through pre-opening preparations with exacting standards and constant criticism @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm here and ready to start. What would you like me to focus on first this morning?"
+        ],
+        [
+          "Bernard Lowe",
+          "Ready? READY?! You should've been here twenty minutes ago prepping the station. Look at this mess—the cups aren't stacked properly, the grinder settings are all wrong, and I can already tell you're going to slow us down during the rush. First, I want you on the espresso machine. Every shot needs to pull at exactly 9 bars of pressure. Not 8.5, not 9.5—exactly 9. And when you steam milk, the temperature better be precise to the degree. I'll be watching every single drink that goes out. One mistake, and we're going to have a very serious conversation about your future here. Now get moving—we open in two minutes."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, of course. I understand—9 bars exactly on the espresso, precise milk temperature. I'll get the cups restacked right now and check the grinder settings with Dolores. I know how important it is to get everything perfect before we open. I'm focused and ready to make sure everything meets your standards."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And I mean GOOD—not just adequate. I've seen your work before, Maeve, and you have a tendency to get sloppy when things get busy. That's not going to fly here. I need you sharp, focused, and anticipating what comes next. Don't just react to orders—think ahead. Have the cups ready, know what milk temperature you need before the order even hits the machine. And keep your hands steady—I can see when you're nervous, and nervous hands make mistakes. We've got a full Monday ahead, so I'll be right here watching the station. Every. Single. Drink. Now get those cups restacked and check that grinder. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Right, I'm on it. I'll get the cups restacked in proper stacks of ten with the tallest on the bottom, and I'll check the grinder calibration with Dolores right now. I've got the 9 bars pressure and milk temperature locked in my head—I'll stay focused and anticipate the orders. I won't let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now stop wasting time talking and get moving. I want those cups restacked in the next sixty seconds. And Maeve—don't think I won't notice if you're cutting corners or rushing through the setup. I've got my eye on you all morning. Every espresso shot, every pour, every interaction with a customer. One slip-up and we're done here. Understood? Now go."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, understood. I'm going now—sixty seconds, got it. I'll restack the cups and check the grinder with Dolores right away. I won't let you down, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Fifty-five seconds now, Maeve. I can see you're still standing there talking instead of moving. The cups won't restack themselves, and that grinder won't calibrate on its own. Every second you waste is a second closer to the morning rush, and I will not have this cafe looking like amateur hour because you're dawdling. Get those hands moving NOW. And when you're done with the cups, I want you to run through a practice pull on the espresso machine—I need to see that you can hit 9 bars consistently before we start serving actual customers. Go. MOVE."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I'm moving right now. I'll have the cups restacked in stacks of ten with the tallest on the bottom within the next minute, and then I'll run through practice pulls on the espresso machine to make sure I'm hitting exactly 9 bars consistently. I'm focused."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now stop wasting my time with confirmations and get to work. I don't need to hear your voice again until those cups are perfectly stacked and you've run at least three flawless practice pulls. And Maeve—when you're running those pulls, I want to see them. I'll be standing right here at the station watching the pressure gauge. No excuses, no delays. The clock is ticking, and every second you spend standing there talking is a second we're not ready for the morning rush. Move. NOW."
+        ],
+        [
+          "Maeve Millay",
+          "I'm going right now, Bernard. No more talking."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finally some action. I want those cups stacked perfectly—and I mean PERFECTLY. If I see even one cup out of alignment, we're starting over. And while you're doing that, I'll be checking the grinder myself because frankly, I don't trust you to get it right the first time. After you finish with the cups, get to that espresso machine and start pulling shots. I want to see consistency, precision, and speed. Three pulls minimum, and they better all hit exactly 9 bars. If you can't handle that simple task, then maybe you're not cut out for this job. Now move—and don't let me catch you standing around again."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I'm getting the cups stacked right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Maeve. Those cups better be perfectly aligned—I can see you're moving too fast, and fast means sloppy. Slow down, focus on precision. Stack them exactly the way I showed you. And keep your shoulders back—you're hunching again, which means you're getting anxious. I need you calm and controlled, not jittery. Once those cups are done, get to the espresso machine. I want to see those practice pulls NOW. And remember—9 bars exactly. Not a tenth of a bar more or less. I'll be right here timing you. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm focusing on precision right now. Getting the cups stacked carefully—one by one, tallest on the bottom. I can feel myself getting tense, but I'm staying steady. I'll have these perfect for you."
+        ],
+        [
+          "Bernard Lowe",
+          "That's right—focus on precision, not speed. Your hands are still shaking though. I can see it. That's exactly the kind of sloppy nervousness that ruins drinks and wastes my time. You need to control that. Once you finish those cups, I want you straight to the espresso machine. No breaks, no water, no excuses. Three perfect pulls at exactly 9 bars, and I'll be standing right here watching the pressure gauge. If you miss even once, we're doing it again until you get it right. The morning rush starts in less than two minutes, Maeve, and I will not have this cafe looking unprepared because you can't keep your nerves in check. Now finish those cups and get to that machine. Move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (settling in and preparing to start work) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "micromanaging an anxious employee through pre-opening preparations with exacting standards and constant criticism @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm here and ready to start. What would you like me to focus on first this morning?"
+        ],
+        [
+          "Bernard Lowe",
+          "Ready? READY?! You should've been here twenty minutes ago prepping the station. Look at this mess—the cups aren't stacked properly, the grinder settings are all wrong, and I can already tell you're going to slow us down during the rush. First, I want you on the espresso machine. Every shot needs to pull at exactly 9 bars of pressure. Not 8.5, not 9.5—exactly 9. And when you steam milk, the temperature better be precise to the degree. I'll be watching every single drink that goes out. One mistake, and we're going to have a very serious conversation about your future here. Now get moving—we open in two minutes."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, of course. I understand—9 bars exactly on the espresso, precise milk temperature. I'll get the cups restacked right now and check the grinder settings with Dolores. I know how important it is to get everything perfect before we open. I'm focused and ready to make sure everything meets your standards."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And I mean GOOD—not just adequate. I've seen your work before, Maeve, and you have a tendency to get sloppy when things get busy. That's not going to fly here. I need you sharp, focused, and anticipating what comes next. Don't just react to orders—think ahead. Have the cups ready, know what milk temperature you need before the order even hits the machine. And keep your hands steady—I can see when you're nervous, and nervous hands make mistakes. We've got a full Monday ahead, so I'll be right here watching the station. Every. Single. Drink. Now get those cups restacked and check that grinder. Move."
+        ],
+        [
+          "Maeve Millay",
+          "Right, I'm on it. I'll get the cups restacked in proper stacks of ten with the tallest on the bottom, and I'll check the grinder calibration with Dolores right now. I've got the 9 bars pressure and milk temperature locked in my head—I'll stay focused and anticipate the orders. I won't let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now stop wasting time talking and get moving. I want those cups restacked in the next sixty seconds. And Maeve—don't think I won't notice if you're cutting corners or rushing through the setup. I've got my eye on you all morning. Every espresso shot, every pour, every interaction with a customer. One slip-up and we're done here. Understood? Now go."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, understood. I'm going now—sixty seconds, got it. I'll restack the cups and check the grinder with Dolores right away. I won't let you down, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Fifty-five seconds now, Maeve. I can see you're still standing there talking instead of moving. The cups won't restack themselves, and that grinder won't calibrate on its own. Every second you waste is a second closer to the morning rush, and I will not have this cafe looking like amateur hour because you're dawdling. Get those hands moving NOW. And when you're done with the cups, I want you to run through a practice pull on the espresso machine—I need to see that you can hit 9 bars consistently before we start serving actual customers. Go. MOVE."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I'm moving right now. I'll have the cups restacked in stacks of ten with the tallest on the bottom within the next minute, and then I'll run through practice pulls on the espresso machine to make sure I'm hitting exactly 9 bars consistently. I'm focused."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now stop wasting my time with confirmations and get to work. I don't need to hear your voice again until those cups are perfectly stacked and you've run at least three flawless practice pulls. And Maeve—when you're running those pulls, I want to see them. I'll be standing right here at the station watching the pressure gauge. No excuses, no delays. The clock is ticking, and every second you spend standing there talking is a second we're not ready for the morning rush. Move. NOW."
+        ],
+        [
+          "Maeve Millay",
+          "I'm going right now, Bernard. No more talking."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finally some action. I want those cups stacked perfectly—and I mean PERFECTLY. If I see even one cup out of alignment, we're starting over. And while you're doing that, I'll be checking the grinder myself because frankly, I don't trust you to get it right the first time. After you finish with the cups, get to that espresso machine and start pulling shots. I want to see consistency, precision, and speed. Three pulls minimum, and they better all hit exactly 9 bars. If you can't handle that simple task, then maybe you're not cut out for this job. Now move—and don't let me catch you standing around again."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I'm getting the cups stacked right now."
+        ],
+        [
+          "Bernard Lowe",
+          "I'm watching you, Maeve. Those cups better be perfectly aligned—I can see you're moving too fast, and fast means sloppy. Slow down, focus on precision. Stack them exactly the way I showed you. And keep your shoulders back—you're hunching again, which means you're getting anxious. I need you calm and controlled, not jittery. Once those cups are done, get to the espresso machine. I want to see those practice pulls NOW. And remember—9 bars exactly. Not a tenth of a bar more or less. I'll be right here timing you. Move."
+        ],
+        [
+          "Maeve Millay",
+          "I'm focusing on precision right now. Getting the cups stacked carefully—one by one, tallest on the bottom. I can feel myself getting tense, but I'm staying steady. I'll have these perfect for you."
+        ],
+        [
+          "Bernard Lowe",
+          "That's right—focus on precision, not speed. Your hands are still shaking though. I can see it. That's exactly the kind of sloppy nervousness that ruins drinks and wastes my time. You need to control that. Once you finish those cups, I want you straight to the espresso machine. No breaks, no water, no excuses. Three perfect pulls at exactly 9 bars, and I'll be standing right here watching the pressure gauge. If you miss even once, we're doing it again until you get it right. The morning rush starts in less than two minutes, Maeve, and I will not have this cafe looking unprepared because you can't keep your nerves in check. Now finish those cups and get to that machine. Move."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:38:10"
+  }
+}

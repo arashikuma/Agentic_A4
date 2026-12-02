@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "🏪✅",
+      "description": "opening and managing Hobbs Cafe (verifying cleanliness standards) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "planning to have breakfast together before tackling a demanding task list with a coworker for mutual emotional support and preparation @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores! You're right on time. I was just finishing up the inventory check. Ready to grab breakfast together before we tackle Bernard's list? We've got a bit before eight, and I think having breakfast together will help us both feel more prepared for the shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, breakfast sounds really good. I... I was actually hoping we could do that together. It helps, you know? Having you there makes everything feel less overwhelming. Bernard's list is pretty intense, but if we're tackling it together, I think I can manage it better. Let's go grab something quick—I could use the company before we start."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect, let's head over to the dining hall right now. I'm glad you're feeling a bit better about it—honestly, having you here makes it easier for me too. We'll get through Bernard's list together, just like we always do. Come on, let's go grab some food before we start the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, let's go. I'm really grateful you suggested this—it makes such a difference. I was already feeling that knot in my stomach thinking about everything Bernard wants done, but knowing we're doing it together... it actually helps. Come on, let's head to the dining hall. We can eat quickly and still have time to mentally prepare before we get started."
+        ],
+        [
+          "Maeve Millay",
+          "Absolutely. Let's get going—we've got this. Come on, the dining hall is just a short walk from here. We'll grab something quick, recharge a bit, and then head back to tackle everything on Bernard's list. One step at a time, just like always."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "planning to have breakfast together before tackling a demanding task list with a coworker for mutual emotional support and preparation @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores! You're right on time. I was just finishing up the inventory check. Ready to grab breakfast together before we tackle Bernard's list? We've got a bit before eight, and I think having breakfast together will help us both feel more prepared for the shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, breakfast sounds really good. I... I was actually hoping we could do that together. It helps, you know? Having you there makes everything feel less overwhelming. Bernard's list is pretty intense, but if we're tackling it together, I think I can manage it better. Let's go grab something quick—I could use the company before we start."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect, let's head over to the dining hall right now. I'm glad you're feeling a bit better about it—honestly, having you here makes it easier for me too. We'll get through Bernard's list together, just like we always do. Come on, let's go grab some food before we start the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, let's go. I'm really grateful you suggested this—it makes such a difference. I was already feeling that knot in my stomach thinking about everything Bernard wants done, but knowing we're doing it together... it actually helps. Come on, let's head to the dining hall. We can eat quickly and still have time to mentally prepare before we get started."
+        ],
+        [
+          "Maeve Millay",
+          "Absolutely. Let's get going—we've got this. Come on, the dining hall is just a short walk from here. We'll grab something quick, recharge a bit, and then head back to tackle everything on Bernard's list. One step at a time, just like always."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:34:50"
+  }
+}

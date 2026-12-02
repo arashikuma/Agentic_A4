@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (continuing walk and checking surroundings) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating with a coworker to clean a cafe before their manager arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve! There you are. I was hoping we'd run into each other. Are you heading to the cafe now? We should make sure we get there soon—Mr. Lowe was pretty clear about needing everything spotless before he arrives. I'm thinking we can tackle the counter and the cases first if we work together."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I'm heading there now! Good timing running into you. You're right, Bernard was really clear about that. I'm a bit nervous about it, honestly, but if we work together we should be able to get everything done before he gets there. Let's pick up the pace—we've got maybe twenty minutes or so before we need to have everything ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "You're right, let's move faster. I'm glad we're doing this together—honestly, I was worried about getting it all done in time. Come on, we can cut through the downtown area and get there a few minutes early. Once we're there, I'll start on the glass cases while you handle the counter? We just need to make sure everything is perfect before he arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that sounds perfect. You take the cases and I'll get the counter—we make a good team. Let's hurry though, I really don't want to be scrambling when he walks in. I hate feeling rushed like that."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, me too. Okay, let's go—we're almost there. We can do this."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating with a coworker to clean a cafe before their manager arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve! There you are. I was hoping we'd run into each other. Are you heading to the cafe now? We should make sure we get there soon—Mr. Lowe was pretty clear about needing everything spotless before he arrives. I'm thinking we can tackle the counter and the cases first if we work together."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I'm heading there now! Good timing running into you. You're right, Bernard was really clear about that. I'm a bit nervous about it, honestly, but if we work together we should be able to get everything done before he gets there. Let's pick up the pace—we've got maybe twenty minutes or so before we need to have everything ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "You're right, let's move faster. I'm glad we're doing this together—honestly, I was worried about getting it all done in time. Come on, we can cut through the downtown area and get there a few minutes early. Once we're there, I'll start on the glass cases while you handle the counter? We just need to make sure everything is perfect before he arrives."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that sounds perfect. You take the cases and I'll get the counter—we make a good team. Let's hurry though, I really don't want to be scrambling when he walks in. I hate feeling rushed like that."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, me too. Okay, let's go—we're almost there. We can do this."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:27:20"
+  }
+}

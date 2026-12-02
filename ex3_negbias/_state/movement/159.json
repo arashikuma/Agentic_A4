@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        16
+      ],
+      "pronunciato": "🚿💄",
+      "description": "completing morning routine (getting dressed and grooming) @ the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        129,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "planning to grab breakfast and coffee with a coworker before heading to a busy Monday shift at the cafe @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey! Good morning. Ready for the shift today? I heard it's supposed to be pretty busy with the usual Monday crowd. Want to grab breakfast together before we head to the cafe?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, absolutely! I'm ready. Breakfast sounds great—I could use some coffee before we head out. The Monday rush is always a bit intense, but at least we'll be in it together. Let me just grab my bag and we can head down to the dining hall."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect! Yeah, I'm definitely ready. The coffee will help—I'm still waking up. Let me just throw on my jacket and we can head down. It's nice having someone to grab breakfast with before the rush starts. Makes the morning feel a lot less rushed, you know?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I know exactly what you mean. It makes such a difference having company on the walk too. Okay, I've got my bag—let's head down and grab something quick. We should have enough time before we need to be at the cafe by eight."
+        ],
+        [
+          "Maeve Millay",
+          "Great! Let's head down now. We can grab some breakfast and coffee, then make our way over to the cafe. I'm looking forward to it—and thanks for always being such a good coworker. Let's go!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        130,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "planning to grab breakfast and coffee with a coworker before heading to a busy Monday shift at the cafe @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey! Good morning. Ready for the shift today? I heard it's supposed to be pretty busy with the usual Monday crowd. Want to grab breakfast together before we head to the cafe?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, absolutely! I'm ready. Breakfast sounds great—I could use some coffee before we head out. The Monday rush is always a bit intense, but at least we'll be in it together. Let me just grab my bag and we can head down to the dining hall."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect! Yeah, I'm definitely ready. The coffee will help—I'm still waking up. Let me just throw on my jacket and we can head down. It's nice having someone to grab breakfast with before the rush starts. Makes the morning feel a lot less rushed, you know?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I know exactly what you mean. It makes such a difference having company on the walk too. Okay, I've got my bag—let's head down and grab something quick. We should have enough time before we need to be at the cafe by eight."
+        ],
+        [
+          "Maeve Millay",
+          "Great! Let's head down now. We can grab some breakfast and coffee, then make our way over to the cafe. I'm looking forward to it—and thanks for always being such a good coworker. Let's go!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:25:30"
+  }
+}
