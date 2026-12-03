@@ -1,20 +1,17 @@
-"""Plot valence trajectories for one or more simulation runs (Exercise 2.3 / 3.4).
-
+"""
 Usage (from the repository root):
-  python valence_plot.py "claude-haiku-4-5=simulation/ex1_bernard_v3" \
-                         "qwen3.8-27B-FP8=simulation/ex1_bernard_v3_qwen_27b" \
-                          "gpt-oss-120b=simulation/ex1_bernard_v3_gptoss" \
-                         --out valence_comparison.png
 
-  ...or point at simulation folders (reads each agent's nodes.json):
-  python valence_plot.py "Gemini=simulation/ex1_bernard_v3" "Qwen=simulation/base_cafe_spiral_qwen"
+python valence_plot.py "claude-haiku-4-5=simulation/ex1_bernard_v3" \
+                        "qwen3.8-27B-FP8=simulation/ex1_bernard_v3_qwen_27b" \
+                        "gpt-oss-120b=simulation/ex1_bernard_v3_gptoss" \
+                        --out valence_comparison.png
+
+To set a time window, use --start and --end.
 
 Time window (default --start 06:00, no end):
   --start 08:30 --end 14:00                          time of day, applied to every day
   --start "2023-02-13 08:30" --end "2023-02-13 14:00"  exact date-times
 
-Each run gets its own panel: dots are individual memories (events, thoughts,
-chats), lines are a rolling mean per agent. Also prints mean / SD / min / max per model and agent.
 """
 import argparse
 import json

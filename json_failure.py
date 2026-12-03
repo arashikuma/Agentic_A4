@@ -1,13 +1,12 @@
 
-"""Count LLM calls and JSON validation failures within a simulation time range.
-
+"""
 Usage:
-  uv run python json_failure.py \
-    --start 07:00 \
-    --end 09:00 \
+uv run python json_failure.py \
     "claude-haiku-4-5=logs/ex1_bernard_v3/2026-11-24_22-23-32_6c59de47/run.jsonl" \
     "qwen3.8-27B=logs/ex1_bernard_v3_qwen_27b/2026-11-24_23-19-56_7b52308d/run.jsonl" \
-    "gpt-oss-120b=logs/ex1_bernard_v3_gptoss/2026-11-25_13-30-55_044aac9c/run.jsonl"
+    "gpt-oss-120b=logs/ex1_bernard_v3_gptoss/2026-11-25_13-30-55_044aac9c/run.jsonl" \
+    --start 07:00 \
+    --end 09:00 
 
 Events without sim_time are included once the start boundary
 has been reached. Reading stops when sim_time reaches the end.
