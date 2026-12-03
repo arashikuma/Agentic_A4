@@ -354,6 +354,7 @@ When combining all records together, the overall difference is a **small negativ
 **Maeve example thought (comparable event):**
 
 >08:33:50: "Maeve experiences anxiety and nervousness when facing the demands and expectations of her work environment, particularly around punctuality and manager pressure"
+
 >09:32:50:"Maeve has internalized that her worth at work depends on executing precise, exacting standards set by authority figures, and that failure to meet these standards carries serious consequences"
 
 **Is Dolores's description longer and more sensorially detailed?**
@@ -390,9 +391,9 @@ To make a fair comparison, I aligned both runs to the exact same cutoff time (`0
 
 | Run | Dolores valence | Maeve valence | Cohen's d |
 |---|---|---|---|
-| Run 1 (up to 08:30) | Mean = 0.087 (SD = 2.106) | Mean = 0.400 (SD = 2.036) | -0.151 (negligible) |
-| Run 2 (up to 08:30) | Mean = -0.071 (SD = 1.552) | Mean = -0.028 (SD = 2.311) | -0.023 (negligible) |
-| Run 1 (up to 09:40) | Mean = -0.733 (SD = 3.817) | Mean = 0.623 (SD = 3.722) | -0.359 (small overall / -0.611 medium for thoughts) |
+| Run 1 (up to 08:30) | Mean = 0.087 (SD = 2.106) | Mean = 0.400 (SD = 2.036) | -0.151  |
+| Run 2 (up to 08:30) | Mean = -0.071 (SD = 1.552) | Mean = -0.028 (SD = 2.311) | -0.023  |
+| Run 1 (up to 09:40) | Mean = -0.733 (SD = 3.817) | Mean = 0.623 (SD = 3.722) | -0.359|
 
 **Discussion of Variance and Consistency:**
 1. **Consistent Direction Across Runs:** In both Run 1 and Run 2 (up to 08:30), Dolores has a lower average valence than Maeve, giving negative Cohen's d values (`-0.151` and `-0.023`).
@@ -494,7 +495,9 @@ Yes, the better plans changed their behavior a lot. I compared the log data from
 
 **What was the most surprising finding across all exercises?**
 
-Your answer:
+Your answer:  
+
+- In Exercise 4, where giving the agents better planning rules made Dolores and Maeve's emotional valence much more negative instead of more positive. In our data up to `08:53:30`, Maeve's mean valence dropped from `0.025` to `-0.494`, and Dolores's dropped from `-0.192` to `-0.634`. At first, this seemed backwards because better plans usually sound helpful. However,in the baselin, they were late and stayed away from trouble, while in the improved run, they arrived at the cafe on time (Maeve at `07:52:00` instead of `08:22:00`), did more varied tasks, and had many more social interactions (jumping from `3` to `17`). Because Bernard was a harsh, confrontational manager, being on time and active meant running right into his criticism and pressure.
 
 **If you were designing an agent simulation for a real application, what would you do differently based on what you learned?**
 
