@@ -1,3 +1,23 @@
+# COURSE
+
+all answer is written in the answer_template.md
+
+Analysis file 
+> - extract_chats.py (Exercise 1) <br>
+> - valence_score.py (Exercise 2) <br>
+> - json_failure.py (Exercise 2) <br>
+> - analyze_ex3.py (Exercise 3) <br>
+> - analyze_ex4.py (Exercise 4) <br>
+
+Image file
+> - valence_comparison.png (Exercise 2) <br>
+> - ex3_valence_trajectory.png (Exercise 3) <br>
+> - ex3_valence_trajectory2.png (Exercise 3)
+
+All run of simulations can be found in simulation_zips (including the scratch file) 
+
+# Code Tutorial
+
 Make sure to follow the instalation in COURSE_GUIDE.MD
 
 # How to run exercise 1 
