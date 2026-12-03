@@ -1,12 +1,13 @@
 # Case Study 4: Answer Template
 
-**Student name(s):** Xiatong Xiong
+**Student name(s):** Maftukhatul Qomariyah Virati & Xiatong Xiong
 
-**Student number(s):** s4196511
+**Student number(s):** s3782999 & s4196511
 
-**Date:** 1 December 2026
+**Date:** 3 Desember 2026
 
-**Models used:** Model A: claude-haiku-4-5 | Model B: openai/gpt-oss-120b | Model C : Qwen/Qwen3.8-27B-FP8
+**Models used:** Model A: claude-haiku-4-5 | Model B: openai/gpt-oss-120b | Model C : Qwen/Qwen3.8-27B-FP8 <br>
+Embbeded Model : ollama nomic-embed-text
 
 ---
 
@@ -14,7 +15,7 @@
 
 ### 1.1 Version 1
 
-**Prompting style used** (e.g., adjectives only, full sentences, concrete examples):
+**Prompting style used** : Similar with innate and learned of Dolores and Maeve. Description of learned mostly focused on how Bernard Lowe is working at the cafe.
 
 **`innate` field:** harsh, strict, disciplined
 
@@ -39,13 +40,16 @@
 
 ### 1.2 Version 2
 
-**Prompting style used:**
+**Prompting style used:** Putting more negative value in the native, change learned into a background story of Bernard's past.  
 
 **`innate` field:** gambler, harsh, critical, controlling, selfish
 
 >
 
 **`learned` field:** Bernard Lowe hate his life, his wife left him and his kids does not talk to him anymore. He has a lot of debt and his cafe has not been doing very well. He just lost a sport bet last night and so he need some money to make up for it. He expects his baristas to go beyond and make him money, secretly does not like Maeve as she tried too hard which remind him of his old days
+
+
+**Sample conversation excerpts (2–3):**
 
 [February 13, 2023, 08:11:50] [437.json]
 > **Dolores Abernathy**: Good morning, Bernard. I'm just getting my apron on and getting ready to unlock the front door for the morning shift. <br>
@@ -66,13 +70,9 @@
 
 >
 
-**Sample conversation excerpts (2–3):**
-
->
-
 ### 1.3 Version 3
 
-**Prompting style used:**
+**Prompting style used:** Giving only negative description of the innate. For the learned make it very explisit about what he is doing and expect from the baristas.
 
 **`innate` field:** narcisistic, foul-mouthed, nasty
 
@@ -111,15 +111,28 @@
 
 **Which version produced the most confrontational Bernard? Which produced the least?**
 
-Your answer:
+Your answer: Version 3 is the most confrontational one. Bernard insults his barristas with sentences like "flapping your gums" (502.json) and "its like babysitting around here". (643.json). The least confrontational is Version 1, the only thing that Bernard says is to remind Maeve to be punctual eventhough we set his traits as harsh, strict and disclipines. Another thing to note is in Version 2, Bernard is only slightly harsher than Version 1. His prompt is a lot darker with gambling debt, family issue and secret dislike of Maeve. It barely seen in the conversation maybe only "we need a strong start given how things have been going" (437.json)
 
 **Does Bernard's actual behaviour match what you wrote? Where is the gap largest?**
 
-Your answer:
+Your answer: To some degree yes, In Version 3, bernard matched our description closely. 
+
+In Version 1, as we set bernard as strict, harsh, disclipined. However Bernard only remind Maeve to be punctual. Another note is He remind her because they are opening the cafe at eight but the sim time shows that its 08.26 already. This is planning inconsistency. 
+
+In Version 2, one of the most interesting thing we found is, Bernard is checking a gambling results as part of his morning routine 
+
+In 246.json
+> "description": "waking up and completing the morning routine (checking phone for messages and sports bet results) @ the Ville:Bernard Lowe's apartment:bathroom:shower"
+
+We were kinda suprised on this as we have not change his daily routine but based on his persona he adapt checking sports bet results.
+
+However, the action does not really translate to his conversation with his barristas. He is suppose to resent Maeve but conversation with her is neutral and professional (487.json). This is the biggest gap we see in our experiments as the model is okay writing a flawed character but not in direct social interaction. 
 
 **Which prompting style was most effective at overriding the LLM's tendency to be polite? Why do you think that is?**
 
-Your answer:
+Your answer: Version 3 that combined only negative innate traits with a learned field describing concrete behaviours ("always has a foul mouth", "very nasty to his baristas", "does not like to be questioned"). Version 1 and 2 which only relied on adjectives and backstory could be translate as positive trait instead of negative one. Explicit description make it very hard to interpret the other way around. 
+
+We think this is reflecting the tension between giving our agents a personas prompt and instruction tuning or RLHF. The LLM was finetuned to be polite and helpful, so the personas have to fight against this tedency. This also shown in Version 3 as Bernard actually never use profanity but only use a polite substitute. This is suggesting that the personas prompt also still on a leash. 
 
 ---
 
@@ -128,10 +141,10 @@ Your answer:
 ### 2.1 Models used
 
 - Model A: claude-haiku-4-5 
-- Model B: qwen3.8-27B 
-- Model C: gpt-oss-120b
+- Model B: gpt-oss-120b
+- Model C: qwen3.8-27B 
 
-**Which Bernard personality did you use (from Exercise 1)?**
+**Which Bernard personality did you use (from Exercise 1)?** Version 3
 
 ### 2.2 Qualitative comparison
 
@@ -209,10 +222,25 @@ Model C (Qwen/Qwen3.8-27B-FP8) excerpt:
 > **Dolores Abernathy**: Yes, sir. I'm getting the machines running right now. <br>
 > **Bernard Lowe**: Don't make me repeat myself. If that first cup isn't perfect, I'm docking your pay. Now get to work. <br>
 
+[February 13, 2023, 08:50:40] [670.json]
+> **Maeve Millay**: Good morning, Mr. Lowe. I'm here and ready to start my shift. <br>
+> **Bernard Lowe**: Good morning. I see you're here. I hope you're ready to start your shift. Let's get to work. <br>
+> **Maeve Millay**: Yes, sir. I'm ready. I'll get started right away. <br>
+
+
 
 Your analysis:
 
+The three different models shows different Bernard's personality even though they have exact same personality. We choose three different kind of models, claude-haiku-4-5 is a commercial, closed model accessed via API, while qwen3.8-27B and gpt-oss-120b are open-weight models that can be run locally. They also differ in size (27B vs. 120B parameters).
 
+In Model A (claude-haiku-4-5) as discussed previously in Exercise 1, the insults are more colorful like using gawking and babysitting. Bernard also become more angry over the conversation and reacting by saying like "stop talking back". We also notice that there are no swearing but only using softer substitute. The employees answer in short, submissive and repetitive 
+"I'll keep working quietly, Bernard. Everything will be ready." (643.json)
+
+Model B (gpt-oss-120b) create more operational and detail oriented Bernard. He use more technical term like calibration and beans, single drips. His tone is harsh and this model is actually a model that use strongest profanity "Don't fuck this up" (511.json). Bernard also keep using repetetive template like Don't think about, no excuses. The employees also keep repeating the instruction back which also make the conversation longs and a little looping. 
+
+Model C (qwen3.8-27B) gives Bernard personality that quite passive aggresive as it incosistent. While he threaten to fire and docking salary of Dolores. When Maeve comes, who are more late than Dolores, he are still exchange pleasanteries with Maeve "Good Morning" and more neutral like "Let's get to work". The content of conversation itself is very generic and short. The employees is more polite in this model with used of Mr. Lowe and Yes, sir. 
+
+Overall, haiku produces the most expressive character dialogue. Gpt-oss produces conversation that are specific to work details but repetitive, while qwen is not quite consistent at keeping the personas. 
 
 ### 2.3 Valence comparison
 
@@ -237,7 +265,11 @@ Your analysis:
 
 **Which model produces more emotional variance?**
 
-Your answer:
+Your answer: gpt-oss-120b has highest emotional variance with highest standard deviation of 3.26. However, if we see from the means of the valence, haiku has lower valence mean of -0.55 with Dolores have a mean of -0.92 and Maeve of -1.41. 
+
+From the chart you can also see that the valence score does not change much until they interact with Bernard who has been modified to be means. It is also quite interesting to see Bernard's mean valence is positive under Haiku (+0.43) and gpt-oss (+0.80), even though he is being mean to his baristas. This suggests the valence score reflects how the agent itself feels and not how harsh the conversation. 
+
+Overall, this is quite align with the qualitative analysis. Haiku's expressive dialogues give the two baristas lowest score, gpt-oss passive agressive give the highest standar deviance of the valence and qwen generic conversation gives almost flat chart. 
 
 ### 2.4 JSON validation failures
 
@@ -254,15 +286,24 @@ End:   09:00:00
 
 **What does this tell you about using different models in agent simulations?**
 
-Your answer:
+Your answer: All three models are reliable to producing a valid JSON setup. In our setup, haiku and qwen had no failed validation and there are only 2 failed validation using gpt-oss-120b with 0.19% failure rates out of 1030 calls. Even so, this means that the simulation need a validation retries or a fallback to make sure the run not crashing or leave it in a loop. 
+
+We can also see that haiku is using the fewest LLM calls, only 755, within 2 hours of sim times. This also shows that using different LLMs might also affects cost and runtime.
+
+Not shown in this table are we also originally try to use haiku-5-5 but it failed with our setup. It rejected setting of both temperature and top_p and then rejected the minItem and maxItem keyword in our JSON scheme. These means that even within the same model family, each model still need to be tested individually. 
 
 ### 2.5 Reflection
 
 **The architecture and personality descriptions are identical. What does it mean that behaviour differs anyway?**
 
-Your answer:
+Your answer: This means that the personas is different as the model of the agents is big part of the agents personality. Personas prompt give a guideline on how the agents should behave, but the model also have experience based on training habits. This is like giving a script of theater to 3 different actors, while the actors are playing the same character, they also still used their own experience to express the difference.
+
+Bernard also still inherits each model's biasses. We use foul-mouthed as an innate description of Bernard. However, haiku avoid swearing, gpt-oss use it freely and qwen going back to polite again. This also could be set by each model safety training and default level of friendliness.
+
+This suggest that the choice of picking LLM is an important factos in agent based simulation. Which means that for reproducibility, the exact model and settings must be reported and not just the code and prompts. We should also check if the agents actually follow their personas and also compare the results with more than one model. 
 
 ---
+
 
 ## Exercise 3: Enabling the Negativity Bias
 
@@ -461,4 +502,4 @@ Your answer:
 
 - In a real system, I would add a cap or decay rate on negative memory weighting so agents do not get stuck in an endless negative loop. Because in Exercise 3, multiplying negative valence by 1.5 caused Dolores's negative thoughts to spiral downward even when objective events were similar. 
 - I would build these concrete rules ,like no repeated actions, regular breaks, specific tasks, and walking steps,into the planning prompt so agents act realistically and on time. In Exercise 4, adding clear rules stopped Maeve from being late and increased social interactions. 
-3.  Since valence scores are generated by an LLM itself, I would also track objective logs, like arrival times, action counts, and interaction frequency, to evaluate agent behavior more reliably.
+-  Since valence scores are generated by an LLM itself, I would also track objective logs, like arrival times, action counts, and interaction frequency, to evaluate agent behavior more reliably.
